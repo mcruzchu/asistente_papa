@@ -1,0 +1,735 @@
+question_id,question,categoria,estrato,system_answer,relevancia,exactitud,claridad,utilidad,global,comentario_juez,used_doc_ids
+1,¿Qué factores influyen en la variabilidad del rendimiento de papa en zonas altoandinas?,Performance,P,"Los factores que influyen en la variabilidad del rendimiento de papa en zonas altoandinas, según el contexto proporcionado, son los siguientes:
+
+- **Altitud del predio agrícola**:  
+  El rendimiento de la papa disminuye a mayor altitud. Esto se debe a que en zonas más altas, generalmente por encima de 3,000 o 3,500 m.s.n.m., las condiciones agroclimáticas son más adversas y afectan negativamente la productividad.
+
+- **Dotación de recursos de los agricultores**:  
+  En las zonas altoandinas, los agricultores suelen ser más pobres y cuentan con menores dotaciones de capital físico y humano. Esto limita su capacidad para invertir en tecnologías y prácticas que mejoren el rendimiento.
+
+- **Transferencia y adopción de tecnología**:  
+  La tecnología agrícola es específica a la localidad y no se transfiere fácilmente entre regiones con diferentes condiciones climáticas y recursos. En zonas altoandinas, la adopción de tecnologías modernas es más lenta, lo que impacta en la productividad.
+
+- **Disponibilidad y uso de insumos**:  
+  El uso de insumos como fertilizantes, pesticidas y sistemas de riego puede aumentar el rendimiento. Sin embargo, en zonas altoandinas, la capacidad para adquirir y aplicar estos insumos es limitada, afectando la productividad.
+
+- **Comportamiento cíclico del rendimiento**:  
+  Existen fluctuaciones cíclicas en el rendimiento de la papa nativa, relacionadas con factores económicos como los precios de la papa, que influyen en la inversión de los productores en insumos y manejo del cultivo.
+
+- **Condiciones socioeconómicas y de mercado**:  
+  Los precios favorables de la papa pueden incentivar a los productores a invertir más en mejorar el rendimiento, mientras que precios bajos pueden limitar estas inversiones.
+
+En resumen, la variabilidad del rendimiento en zonas altoandinas está influenciada por factores agroecológicos (altitud y clima), económicos (recursos y precios), y tecnológicos (transferencia y adopción de tecnología), que en conjunto determinan las diferencias en productividad observadas en estas regiones.",5,5,5,5,5,"La respuesta identifica y explica de manera clara y precisa los principales factores que influyen en la variabilidad del rendimiento de papa en zonas altoandinas, abarcando aspectos agroecológicos, tecnológicos y socioeconómicos. Es técnicamente correcta, relevante y útil para orientar acciones de manejo.",3c187cde-6adf-4d15-b77e-22f44abc1b96
+2,¿Cómo afecta la altitud al contenido de materia seca del tubérculo?,Performance,P,"El contexto proporcionado no contiene información específica sobre cómo afecta la altitud al contenido de materia seca del tubérculo de papa. Sin embargo, se menciona que la papa es originaria de las grandes alturas del trópico andino, donde el llenado del tubérculo es mejor estimulado por condiciones ambientales propias de esas altitudes, como:
+
+- Fotoperiodos cortos
+- Alta intensidad luminosa
+- Climas fríos con temperaturas promedio diarias de 15° a 18°C
+
+Estas condiciones favorecen el llenado del tubérculo, lo que podría estar relacionado con un mejor desarrollo y posiblemente un mayor contenido de materia seca, aunque el texto no lo especifica directamente.
+
+Para una respuesta precisa sobre el efecto de la altitud en el contenido de materia seca, se requeriría información adicional no incluida en el contexto proporcionado.",4,4,5,3,4,"La respuesta reconoce la falta de información directa en el contexto y explica cómo las condiciones asociadas a la altitud pueden influir en el llenado del tubérculo, lo cual es relevante y técnicamente plausible. Es clara y comprensible, pero la utilidad es limitada porque no ofrece recomendaciones prácticas ni una conclusión definitiva sobre la relación entre altitud y materia seca.",b3201c56-8d1d-4207-8058-01724152d3bf
+3,¿Qué variables determinan la concentración de azúcares reductores?,Performance,P,"En el contexto proporcionado, no se especifican directamente las variables que determinan la concentración de azúcares reductores en la papa. Sin embargo, se mencionan algunos aspectos relacionados con el contenido de azúcares en los tubérculos que pueden influir en su concentración:
+
+- **Variedad genética:** Se observa variabilidad en el contenido de azúcares entre diferentes clones y variedades (por ejemplo, la variedad Yungay presenta un máximo valor de 0.37% de azúcares, mientras que otros clones tienen valores menores).
+
+- **Relación con el sabor y la calidad para fritura:** Un contenido elevado de azúcares reductores produce una coloración oscura y sabor amargo en productos fritos, mientras que un contenido reducido da una buena coloración.
+
+- **Métodos de medición y correlación con características físicas:** Se ha encontrado una alta correlación entre el contenido de glucosa (azúcar reductor) y el color de hojuela, lo que indica que el color puede ser un indicador indirecto de la concentración de azúcares reductores.
+
+No se mencionan factores ambientales, de manejo o fisiológicos específicos que determinen la concentración de azúcares reductores en el tubérculo dentro del fragmento proporcionado. Para una respuesta más completa sería necesario contar con información adicional.",3,3,4,2,3,"La respuesta identifica la variedad genética como variable, pero omite factores clave como temperatura, almacenamiento, madurez y manejo agronómico, que son determinantes conocidos. Es clara en lo que menciona, pero la utilidad es limitada por la falta de información práctica y aplicable para el manejo del cultivo.",3bc62080-5f5a-47d5-8870-20cc07137349
+4,¿Cómo se clasifica el calibre de papa para mercado fresco en la región andina?,Performance,P,"En el contexto proporcionado no se incluye información específica sobre la clasificación del calibre de papa para mercado fresco en la región andina. 
+
+Por lo tanto, no es posible responder con detalle cómo se clasifica el calibre de papa para mercado fresco basándonos únicamente en los documentos disponibles. 
+
+Si necesitas información sobre otros aspectos del manejo o comercialización de la papa, puedo ayudarte con gusto.",2,3,4,1,2,"La respuesta reconoce la falta de información específica, pero no aporta ningún dato relevante ni orientación general sobre la clasificación de calibre, lo que limita su utilidad y relevancia para la pregunta planteada.",0c752c50-cca3-4399-b4bd-113d06f71192
+5,¿Qué indicadores permiten evaluar calidad comercial del tubérculo?,Performance,P,"Los indicadores que permiten evaluar la calidad comercial del tubérculo de papa, según el contexto proporcionado, son los siguientes:
+
+- **Apariencia del tubérculo (Tuber_Apper):**  
+  Se evalúa mediante una escala de 1 a 9 basada en la forma y tamaño de los tubérculos:  
+  - 1: Muy pobre (tubérculos deformes y tamaño desuniforme, muy bajo rendimiento)  
+  - 3: Pobre (tubérculos deformes y tamaño desuniforme, bajo rendimiento)  
+  - 5: Regular (buena forma pero tamaño desuniforme, rendimiento intermedio)  
+  - 7: Bueno (buena forma y tamaño uniforme, buen rendimiento)  
+  - 9: Muy bueno (buena forma y tamaño uniforme, alto rendimiento)
+
+- **Uniformidad del tubérculo (Tub_Unif):**  
+  Evaluación global de la uniformidad del tamaño de los tubérculos en la cosecha, usando una escala de 1 a 9:  
+  - 1: Muy heterogéneo (presencia de todos los tamaños, desde muy pequeños a grandes)  
+  - 3: Heterogéneo (predomina un tamaño pero hay otros presentes)  
+  - Escalas superiores indican mayor uniformidad (aunque el detalle no está completo en el fragmento).
+
+Estos indicadores permiten valorar la calidad comercial en términos de forma, tamaño y uniformidad, aspectos clave para la aceptación en el mercado.",5,4,5,4,4,"La respuesta identifica correctamente dos indicadores clave (apariencia y uniformidad) y describe escalas de evaluación, lo cual es relevante y claro. Sin embargo, omite otros indicadores comerciales importantes como daños mecánicos, presencia de enfermedades o defectos externos, por lo que la exactitud y utilidad no alcanzan el máximo.",b3035d3c-b579-4b1b-9545-a408f8e6e3fe;b3201c56-8d1d-4207-8058-01724152d3bf
+6,¿Cómo influye el estrés hídrico en la formación de tubérculos?,Performance,P,"Según el contexto proporcionado sobre el cultivo de papa, el estrés hídrico influye en la formación de tubérculos de la siguiente manera:
+
+- La formación y el número de tubérculos producidos por planta son específicos a la campaña, la humedad del suelo y el cultivar. Esto indica que la disponibilidad de agua es un factor ambiental clave que afecta la tuberización.
+- Durante la fase de iniciación de tuberización, las condiciones ambientales como el manejo del agua influyen en el inicio y éxito de la formación de tubérculos.
+- El llenado y crecimiento del tubérculo dependen de la disponibilidad de fotosintatos, que a su vez están relacionados con la salud y desarrollo del follaje, el cual puede verse afectado por estrés hídrico.
+- La humedad del suelo y el uso del agua son factores meteorológicos que influyen en el llenado del tubérculo, por lo que un estrés hídrico puede limitar el tamaño y peso final de los tubérculos.
+- En resumen, el estrés hídrico puede afectar negativamente tanto la iniciación como el crecimiento y llenado de tubérculos, reduciendo el rendimiento final del cultivo.
+
+Por lo tanto, un manejo adecuado del riego y la nutrición hídrica es fundamental para favorecer la tuberización y obtener una producción aceptable de papa.",5,5,5,5,5,"La respuesta aborda de manera precisa y completa cómo el estrés hídrico afecta la formación de tubérculos, explicando tanto la iniciación como el llenado, y resalta la importancia del manejo del riego. Es clara, técnicamente correcta y útil para la toma de decisiones en el manejo del cultivo de papa.",b3201c56-8d1d-4207-8058-01724152d3bf
+7,¿Qué defectos fisiológicos son más comunes en papa cultivada a más de 3000 msnm?,Performance,P,"En el contexto proporcionado no se especifican directamente los defectos fisiológicos más comunes en papa cultivada a más de 3000 msnm. Sin embargo, se mencionan aspectos relacionados con la fisiología y el ambiente que pueden influir en el desarrollo y calidad de los tubérculos, especialmente en sistemas como la aeroponía ubicados en altitudes entre 2600 y 3500 msnm.
+
+Con base en la información disponible, se puede inferir que los factores ambientales en altitudes elevadas (más de 3000 msnm) que podrían afectar la fisiología de la papa incluyen:
+
+- **Temperatura:** La papa requiere temperaturas diurnas entre 18 y 25ºC y nocturnas entre 8 y 15ºC para un desarrollo óptimo. Temperaturas fuera de este rango pueden afectar la formación de tubérculos y favorecer defectos.
+  
+- **Fotoperiodo y calidad de luz:** La luz y el fotoperiodo influyen en la tuberización. La exposición de estolones a la luz puede inducir la formación de tallos aéreos en lugar de tubérculos, lo que es un defecto fisiológico.
+
+- **Humedad y oscuridad en la base del tallo:** Son necesarias para la formación adecuada de estolones y tubérculos. Condiciones inadecuadas pueden afectar el desarrollo tuberoso.
+
+- **Nutrientes:** Un exceso de nitrógeno puede estimular el desarrollo de tallos y hojas en lugar de tubérculos, mientras que un balance adecuado es crucial para evitar defectos.
+
+- **Control de temperatura y luz en sistemas aeropónicos:** En módulos aeropónicos, la entrada de luz a los estolones (por ejemplo, si los módulos no están bien cerrados) puede causar formación de hojas en estolones, un defecto fisiológico.
+
+En resumen, aunque no se listan defectos específicos en el texto, los problemas fisiológicos más probables en papa cultivada a más de 3000 msnm estarían relacionados con:
+
+- Formación de tallos aéreos en lugar de tubérculos debido a la exposición de estolones a la luz.
+- Problemas en la tuberización por temperaturas inadecuadas (demasiado bajas o altas).
+- Desarrollo excesivo de follaje y retraso en la tuberización por desequilibrios nutricionales, especialmente exceso de nitrógeno.
+
+Para un diagnóstico más preciso de defectos fisiológicos específicos en papa a más de 3000 msnm, sería necesario consultar fuentes adicionales especializadas.",4,4,4,3,4,"La respuesta identifica factores ambientales y fisiológicos relevantes para el cultivo de papa a más de 3000 msnm y menciona defectos plausibles como la formación de tallos aéreos y problemas de tuberización. Sin embargo, no enumera explícitamente defectos fisiológicos clásicos (como corazón hueco, greening, agrietamiento, etc.), lo que limita su utilidad práctica. La explicación es clara y técnicamente correcta, pero podría ser más específica y accionable.",fc1818cd-a7ed-4744-85c2-67a976c90398
+8,¿Cómo afecta el frío nocturno al rendimiento final?,Performance,P,"El frío nocturno, especialmente las heladas, afecta el rendimiento final de la papa de la siguiente manera, según el contexto proporcionado:
+
+- **Impacto variable según la variedad:** Algunas variedades de papa son más tolerantes a las heladas y mantienen un buen rendimiento, mientras que otras son muy susceptibles y presentan pérdidas significativas. Por ejemplo, variedades como Jubaleña, INIAP - Catalina y Tushpa no fueron afectadas por la helada y mostraron altos rendimientos, mientras que ICA-Única e INIAP - Yana Shungo fueron muy afectadas y tuvieron rendimientos bajos.
+
+- **Magnitud del daño:** Dependiendo de la intensidad y duración de la helada, el daño puede afectar el rendimiento entre un 30% hasta un 100%. Las heladas más severas y prolongadas causan mayor daño.
+
+- **Relación con variables fenológicas:** Variedades con mayor altura de planta y madurez tardía tienden a recuperarse mejor después de la helada, lo que minimiza el impacto negativo en el rendimiento.
+
+- **Severidad del daño:** Se evalúa en diferentes momentos (por ejemplo, 1 y 17 días después de la helada) y está correlacionada negativamente con el rendimiento; es decir, a mayor severidad del daño, menor rendimiento.
+
+- **Capacidad de recuperación:** La severidad 3, que mide el nivel de recuperación después del daño, también influye en el rendimiento final. Variedades con mejor recuperación logran mantener mejores rendimientos.
+
+- **Medidas de manejo:** Aunque se aplicaron fertilización foliar y bioestimulación después de la helada para mejorar la recuperación, la principal estrategia para enfrentar el frío nocturno es el uso de variedades tolerantes o resistentes, ya que los tratamientos químicos o culturales tienen poca efectividad para controlar el daño por heladas.
+
+En resumen, el frío nocturno afecta negativamente el rendimiento de la papa, pero el grado de impacto depende de la variedad, la severidad de la helada, la etapa fenológica y la capacidad de recuperación de la planta. La selección de variedades tolerantes es la mejor estrategia para mitigar este riesgo.",5,5,5,5,5,"La respuesta aborda de manera completa y precisa cómo el frío nocturno afecta el rendimiento de la papa, considerando factores varietales, fenológicos y de manejo. Es clara, técnica y ofrece recomendaciones prácticas y accionables, especialmente sobre la selección varietal como estrategia principal.",6854847d-fe9d-4ee5-bf48-af54ef9d1811
+9,¿Qué relación existe entre área foliar y rendimiento en papa andina?,Performance,P,"En el contexto proporcionado sobre el cultivo de papa andina, no se menciona explícitamente la relación entre el área foliar y el rendimiento. Sin embargo, se pueden destacar algunos puntos relevantes relacionados con el rendimiento en papa andina que podrían ser útiles para entender factores que influyen en el rendimiento:
+
+- El rendimiento de la papa varía según la altitud, disminuyendo a mayor altura debido a menores recursos y dotación tecnológica de los agricultores en zonas altas.
+- La transferencia de tecnología es específica a la localidad y no es inmediata, lo que afecta la mejora del rendimiento en zonas andinas.
+- El rendimiento ha mostrado una tendencia creciente en general, incluso en zonas por encima de 3,000 y 3,500 m.s.n.m., donde se produce la papa andina.
+- Los productores tienden a aumentar el rendimiento por hectárea (posiblemente mediante mejores prácticas agronómicas, uso de fertilizantes o sistemas de riego) más que a expandir la superficie sembrada cuando los precios son favorables.
+- En papa nativa (que incluye variedades andinas), los niveles de rendimiento son inferiores a los de la papa en general, reflejando la influencia de la altitud y condiciones específicas de cultivo.
+
+Dado que el área foliar no se menciona directamente en el contexto, no es posible establecer una relación concreta entre área foliar y rendimiento en papa andina basándose únicamente en la información proporcionada. Para un análisis específico sobre área foliar y rendimiento sería necesario consultar estudios agronómicos especializados que midan esta variable.",2,3,4,2,2,"La respuesta no aborda directamente la relación entre área foliar y rendimiento en papa andina, desviándose hacia factores generales de rendimiento. Aunque es clara y técnicamente correcta en lo que menciona, no responde a la pregunta específica ni ofrece recomendaciones prácticas sobre el manejo del área foliar para mejorar el rendimiento.",3c187cde-6adf-4d15-b77e-22f44abc1b96
+10,¿Cómo impacta la helada en la productividad del cultivo?,Performance,P,"El impacto de la helada en la productividad del cultivo de papa, según el contexto proporcionado, se puede resumir de la siguiente manera:
+
+- **Variabilidad en el daño según la variedad:**  
+  Algunas variedades de papa son más tolerantes a las heladas, mientras que otras son muy susceptibles. Por ejemplo, variedades como Jubaleña, INIAP - Catalina y Tushpa no fueron afectadas significativamente por la helada, mientras que ICA-Única e INIAP - Yana Shungo sufrieron daños severos.
+
+- **Magnitud del daño y rendimiento:**  
+  La severidad del daño por helada (evaluada en diferentes momentos después del evento) tiene una correlación negativa con el rendimiento; es decir, a mayor severidad, menor rendimiento. Sin embargo, esta relación puede variar según la variedad y su capacidad de recuperación.
+
+- **Recuperación post-helada:**  
+  Se observó que las variedades de madurez tardía tienden a recuperarse mejor después de la helada, lo que minimiza el impacto negativo en el rendimiento final.
+
+- **Porcentaje de reducción en rendimiento:**  
+  Dependiendo de la etapa fenológica y la intensidad/duración de la helada, los rendimientos pueden verse afectados entre un 30% y hasta un 100%.
+
+- **Factores fisiológicos relacionados:**  
+  Variables como la altura de planta y el vigor están correlacionadas positivamente con el rendimiento y pueden ser indicadores de la capacidad de recuperación tras la helada.
+
+- **Medidas de manejo:**  
+  Los tratamientos químicos o culturales para controlar el daño por helada no son muy efectivos; la estrategia más viable es el uso de variedades tolerantes o resistentes mediante programas de mejoramiento genético.
+
+En resumen, la helada puede causar daños significativos en el cultivo de papa, afectando severamente el rendimiento, pero el grado de impacto depende de la variedad, la etapa de desarrollo y la capacidad de recuperación de la planta. La selección de variedades tolerantes es la mejor estrategia para mitigar estos efectos.",5,5,5,5,5,"La respuesta aborda de manera completa y precisa el impacto de la helada en la productividad de la papa, considerando variabilidad varietal, magnitud del daño, recuperación, reducción de rendimiento, factores fisiológicos y estrategias de manejo. Es clara, técnica y útil para la toma de decisiones en campo.",6854847d-fe9d-4ee5-bf48-af54ef9d1811
+11,¿Qué variedades de papa son más resistentes a heladas en la región andina?,Genotype,G,"En el contexto proporcionado sobre el cultivo de papa en Ecuador, no se especifica directamente qué variedades de papa son más resistentes a las heladas en la región andina. Sin embargo, se pueden destacar algunos puntos relevantes relacionados con las variedades y las condiciones climáticas:
+
+- La región andina presenta heladas frecuentes, especialmente en altitudes entre 2,600 y 3,600 m, lo que afecta los rendimientos de la papa.
+- Las variedades cultivadas en Ecuador incluyen tanto nativas como mejoradas, con especies como Solanum tuberosum spp. andigena - tuberosum y Solanum phureja.
+- Algunas especies silvestres como Solanum demissum y Solanum pausissectum han sido utilizadas en cruzas para aportar resistencia a enfermedades, pero no se menciona específicamente resistencia a heladas.
+- En la zona sur, donde las heladas son frecuentes, se cultivan variedades tradicionales como Bolona y otras cruzadas con esta variedad, aunque no se indica explícitamente su resistencia a heladas.
+
+Conclusión:  
+El documento no proporciona información específica sobre variedades de papa con mayor resistencia a heladas en la región andina. Para determinar las variedades más resistentes a heladas, sería necesario consultar fuentes adicionales especializadas en mejoramiento genético y adaptación climática de la papa.",3,4,5,2,3,"La respuesta reconoce la falta de información específica y contextualiza sobre variedades y especies cultivadas, pero no responde directamente a la pregunta sobre cuáles son las variedades más resistentes a heladas. Es clara y técnicamente correcta, pero poco útil y accionable para el manejo práctico.",0c752c50-cca3-4399-b4bd-113d06f71192
+12,¿Qué diferencias agronómicas existen entre papa nativa y papa mejorada?,Genotype,G,"Con base en el contexto proporcionado sobre el cultivo de papa, las diferencias agronómicas entre papa nativa y papa mejorada pueden resumirse de la siguiente manera:
+
+**Papa Nativa:**
+- **Diversidad genética:** Alta diversidad genética con variedades locales que presentan características específicas como pulpa pigmentada (amarillo, rojo, púrpura) y diferentes grupos genéticos (stenotomum, goniocalyx, phureja).
+- **Valor nutricional:** Algunas papas nativas tienen alto contenido de materia seca (>27%), bajo contenido de azúcares reductores (<0.2%), y alto contenido de pigmentos antioxidantes (carotenos, antocianinas), lo que les confiere valor agregado nutricional y funcional.
+- **Adaptación:** Están adaptadas a condiciones locales, incluyendo altitudes elevadas (3400 a 3910 m) y rangos de temperatura de 4 a 18 °C.
+- **Uso:** Además del consumo directo, algunas variedades nativas son valoradas para la producción de chips con colores atractivos y estabilidad en materia seca.
+
+**Papa Mejorada:**
+- **Mejoramiento genético:** Desarrolladas mediante programas de mejoramiento genético (CIP, INIA) que combinan características deseables como resistencia a enfermedades (ej. tizón tardío), buen rendimiento y calidad de tubérculo.
+- **Rendimiento:** Variedades mejoradas muestran rendimientos superiores y más estables; por ejemplo, rendimientos promedio de 11 t/ha con incrementos de 1 t/ha en nuevas variedades mejoradas.
+- **Adopción:** Variedades mejoradas como INIA 303 Canchán, INIA 302 Amarilis y Yungay son ampliamente adoptadas, cubriendo el 60% del área sembrada en Perú.
+- **Características agronómicas:** Resistencia a enfermedades, mejor respuesta a prácticas agronómicas, y adaptación a diferentes condiciones agroecológicas.
+- **Impacto socioeconómico:** Facilitan el acceso a mercados y generan beneficios económicos para los productores, especialmente cuando se combinan con capacitación en manejo de plagas y enfermedades.
+
+En resumen, la papa nativa destaca por su diversidad genética y valor nutricional específico, mientras que la papa mejorada se caracteriza por su mayor rendimiento, resistencia a enfermedades y adopción masiva, resultado de programas de mejoramiento genético orientados a la productividad y mercado.",5,5,5,5,5,"La respuesta compara de manera precisa y detallada las diferencias agronómicas entre papa nativa y mejorada, abordando aspectos clave como diversidad genética, adaptación, rendimiento, resistencia a enfermedades y valor nutricional. Es clara, relevante y útil para técnicos o extensionistas, proporcionando información accionable y técnicamente correcta.",4c3890d8-ff8d-42b3-a417-62e475d027a1;7a486749-29bf-46d7-a7dc-6e27eb199414;aa72fb24-a0d2-4360-a363-59ef8d30be70
+13,¿Qué variedades presentan mayor tolerancia a Phytophthora infestans?,Genotype,G,"Las variedades de papa que presentan mayor tolerancia o resistencia a Phytophthora infestans, según el contexto proporcionado, son las siguientes:
+
+- **Variedades liberadas por el Instituto Nacional de Innovación Agraria (INIA) del Perú**:
+  - **Chucmarina**
+  - **Anteñita**
+  
+  Estas variedades tienen altos niveles de resistencia horizontal, alto rendimiento y buena calidad para mesa e industria. Pertenecen a la población de mejoramiento B3C1 del CIP.
+
+- **Variedades mejoradas a partir de variedades nativas de Solanum tuberosum spp. andigena**:
+  - **Pallay Poncho**
+  - **Puca Lliclla**
+  - **Antiplano**
+  
+  Estas mantienen la forma de la variedad nativa, diversidad de colores de piel y contenido de materia seca, además de presentar alto nivel de resistencia horizontal y alto rendimiento. Pertenecen a la población mejorada B1C5.
+
+- **Variedades nativas con niveles de resistencia similares o mejores que Chucmarina**:
+  - Se identificaron 19 accesiones de cultivares nativos con buena resistencia genética al tizón tardío.
+
+- **Especies silvestres con altos niveles de resistencia**:
+  - Solanum urubambae
+  - Solanum violaeimamoratum
+  - Solanum cantense
+  - Solanum cajamarquense
+  - Solanum orophilum
+  - Solanum velardei
+  - Solanum wittmackii
+
+- **Variedades que han perdido resistencia genética debido a poblaciones más virulentas del patógeno**:
+  - Canchan
+  - Amarilis
+  - Perricholi
+  - Serranita
+  
+  Estas variedades, aunque usadas en la industria de procesamiento, presentan bajos niveles de resistencia actualmente.
+
+En resumen, para un manejo efectivo contra Phytophthora infestans, se recomienda el uso de variedades como Chucmarina, Anteñita, Pallay Poncho, Puca Lliclla y Antiplano, así como considerar la diversidad genética de cultivares nativos y especies silvestres con alta resistencia.",5,5,5,5,5,"La respuesta identifica correctamente variedades y especies con tolerancia a Phytophthora infestans, distingue entre resistencia horizontal y pérdida de resistencia, y proporciona ejemplos concretos y útiles. Es clara, técnica y accionable para el manejo del cultivo de papa.",1c2562e7-3cf5-4d0e-a4b6-a26cae27effd
+14,¿Cómo influye la precocidad varietal en sistemas de altura?,Genotype,G,"En el contexto proporcionado sobre el cultivo de papa, no se dispone de información específica acerca de cómo influye la precocidad varietal en sistemas de altura. 
+
+Sin embargo, se menciona que la relación de la helada con el rendimiento puede explorarse evaluando la altura de planta, la madurez (que está relacionada con la precocidad) y la severidad, lo que sugiere que la precocidad varietal puede tener algún impacto en la respuesta de la planta frente a condiciones ambientales como bajas temperaturas.
+
+Para un análisis detallado y técnico sobre la influencia de la precocidad varietal en sistemas de altura, sería necesario contar con información adicional específica que no está incluida en los fragmentos proporcionados.",2,2,3,2,2,"La respuesta no aborda de manera directa ni suficiente la influencia de la precocidad varietal en sistemas de altura, limitándose a señalar la falta de información específica y haciendo solo una referencia indirecta a la relación con la madurez y la helada. No ofrece recomendaciones prácticas ni explicaciones técnicas claras sobre el tema, lo que reduce su utilidad y relevancia para el manejo del cultivo de papa en altura.",6854847d-fe9d-4ee5-bf48-af54ef9d1811;ec0d9b24-ff59-4599-b4d4-808857add185
+15,¿Qué características genéticas determinan el color del tubérculo?,Genotype,G,"En el contexto proporcionado sobre las variedades de papa nativa de Tayabamba, no se especifican directamente las características genéticas que determinan el color del tubérculo. Sin embargo, se mencionan aspectos morfológicos y descriptivos relacionados con el color, que pueden estar influenciados por la genética, tales como:
+
+- Color primario de la piel del tubérculo (por ejemplo, morado, amarillo intermedio, blanco).
+- Color secundario de la piel del tubérculo (por ejemplo, blanco, con áreas pigmentadas).
+- Distribución del color secundario del tubérculo (por ejemplo, como anteojos, común en las yemas).
+- Color predominante de la pulpa del tubérculo (por ejemplo, blanco).
+- Ausencia o presencia de pigmentación en estructuras relacionadas (por ejemplo, pigmentación en anteras, pistilo, brotes).
+
+Además, se menciona que algunas pigmentaciones están relacionadas con la presencia o ausencia de compuestos como las antocianinas (por ejemplo, ""sin antocianinas"" en el pistilo).
+
+En resumen, el color del tubérculo está determinado por la expresión genética que controla la producción y distribución de pigmentos (como antocianinas y otros), pero el documento no detalla los genes específicos involucrados ni sus mecanismos moleculares.
+
+Si requiere información genética precisa sobre los determinantes del color del tubérculo, esta no está contenida en el contexto proporcionado.",3,3,4,2,3,"La respuesta reconoce la falta de información genética específica en el contexto, pero describe correctamente los aspectos morfológicos relacionados con el color y menciona la influencia de pigmentos como las antocianinas. Sin embargo, no aborda directamente las características genéticas determinantes, limitando su utilidad y relevancia para la pregunta original.",958e85d4-ada1-4430-b768-db93446ad866
+16,¿Qué variedades son más aptas para procesamiento en zonas andinas?,Genotype,G,"Las variedades de papa más aptas para procesamiento en la zona andina, según el contexto proporcionado, son las siguientes:
+
+- **Variedades tradicionales y de uso común en la industria andina:**
+  - **Capiro (1968):** Utilizada en Bolivia, Colombia, Ecuador y Perú. Es una variedad de doble propósito, apta tanto para consumo en fresco como para procesamiento.
+  - **Única (1998/2018):** Seleccionada a partir de germoplasma del CIP, usada en Bolivia, Colombia, Ecuador y Perú. También es de doble propósito.
+  - **Super Chola (1984):** Usada en Colombia, variedad de doble propósito.
+  - **Canchán (1990):** Utilizada en Perú, también de doble propósito.
+  - **Jatun Puka (Única) (1998/2018):** Bolivia.
+  - **Desirée (1962):** Bolivia.
+  - **Pastusa Suprema (2002):** Colombia.
+  - **Fripapa (1995):** Colombia.
+  - **Amarilis (1993):** Perú.
+  - **Bicentenario (2021):** Perú.
+
+- **Variedades más recientes y específicas para procesamiento:**
+  - **Libertad (2015):** Ecuador, seleccionada a partir de germoplasma del CIP.
+  - **Josefina (2015):** Ecuador.
+  - **Fátima (2019):** Ecuador.
+  - **SuperFri (2022):** Ecuador.
+  - **CIP-Poderosa Crocante:** Variedad en prueba en Perú por la empresa Inka Crops, seleccionada por el CIP.
+
+**Consideraciones adicionales:**
+
+- Muchas de estas variedades son consideradas de doble propósito, es decir, aptas tanto para consumo en fresco como para procesamiento.
+- Existen otras variedades potenciales para procesamiento que no se cultivan ampliamente debido a limitaciones en la interacción entre investigadores y empresas procesadoras.
+- El segmento artesanal de procesamiento es menos exigente en cuanto a características, pero requiere un volumen importante de materia prima.
+- Se recomienda fortalecer la producción y difusión de semilla de calidad de estas variedades para mejorar su uso en la industria.
+
+En resumen, las variedades aptas para procesamiento en la zona andina incluyen tanto variedades tradicionales de larga data como nuevas variedades seleccionadas por centros de investigación como el CIP, con énfasis en aquellas que cumplen con los estándares de calidad requeridos por la industria.",5,4,5,4,4,"La respuesta proporciona una lista detallada y relevante de variedades aptas para procesamiento en zonas andinas, diferenciando entre tradicionales y recientes. Es clara y comprensible, y ofrece consideraciones útiles sobre el contexto productivo. Sin embargo, falta especificar para qué tipo de procesamiento (chips, puré, etc.) es más apta cada variedad, lo que limitaría la utilidad práctica para decisiones específicas.",becd2bd2-96f7-41d5-b1f3-5058b2d985d5;e6eb6e47-893a-4ce6-b879-43706ce926da
+17,¿Cómo varía la duración del ciclo según la variedad?,Genotype,G,"En el contexto proporcionado no se menciona información específica sobre la duración del ciclo de cultivo según las variedades de papa evaluadas (CIP-PODEROSA WATIA CIP396034.103, Canchan y UNICA). El documento se enfoca principalmente en aspectos de calidad para horneado (sabor y textura), resistencia a enfermedades (rancha), homogeneidad y estabilidad genética de la variedad CIP-PODEROSA WATIA.
+
+Por lo tanto, no hay datos disponibles en el contexto sobre la variación en la duración del ciclo de cultivo según la variedad. Si requiere información sobre este aspecto, sería necesario consultar fuentes adicionales específicas sobre el ciclo fenológico de cada variedad.",3,5,5,3,4,"La respuesta es clara y precisa al indicar que el contexto no proporciona información sobre la duración del ciclo según la variedad, lo cual es exacto. Sin embargo, no aporta información adicional ni recomendaciones prácticas, limitando su utilidad y relevancia para el manejo del cultivo.",5466df87-6f78-4556-8f20-3f9818588731
+18,¿Qué resistencia genética existe frente a virus PVY?,Genotype,G,"La resistencia genética frente al virus del mosaico de la papa Y (PVY) se clasifica en tres tipos principales, según el contexto proporcionado:
+
+- **Resistencia extrema (RE):**
+  - Es el nivel más alto y estable de resistencia.
+  - Inhibe la multiplicación del virus a tal grado que la infección no se detecta mediante pruebas de indexado.
+  - Controlada por un solo gen dominante.
+  - Utilizada en programas de mejoramiento genético, como los del CIP.
+  - Se evalúa en condiciones controladas de invernadero con temperaturas entre 19 y 24ºC (máximas) y 15 y 21ºC (mínimas).
+  - La variedad peruana Costanera es un ejemplo con resistencia extrema al PVY.
+
+- **Hipersensibilidad (HS):**
+  - Es una forma específica de resistencia caracterizada por una reacción necrótica local en el sitio de infección inicial.
+  - Esta reacción impide la diseminación del virus en la planta.
+  - La expresión de la hipersensibilidad puede verse afectada por temperaturas altas, que reducen su eficacia y pueden causar necrosis sistémica.
+  - La hipersensibilidad al PVY es más difícil de observar y parece depender de la interacción de genes menores con genes Ny.
+
+- **Resistencia relativa:**
+  - De naturaleza poligénica (influenciada por varios genes).
+  - Confiera varios grados de resistencia a la infección.
+  - Es evaluada en campo bajo alta presión de vectores (áfidos) y condiciones de alta incidencia viral.
+  - Se mide en términos de porcentaje de plantas infectadas y reducción de rendimiento.
+  - Clones con 25% o menos de plantas infectadas en pruebas de exposición son considerados relativamente resistentes.
+  - Algunos clones pueden ser tolerantes, mostrando alta infección pero sin reducción significativa en rendimiento.
+
+En resumen, la resistencia genética al PVY en papa puede ser extrema, hipersensible o relativa, cada una con características y mecanismos distintos, y su evaluación se realiza mediante pruebas de campo y laboratorio específicas.",5,5,5,5,5,"La respuesta describe de manera precisa y detallada los tipos de resistencia genética frente a PVY, incluyendo mecanismos, ejemplos y métodos de evaluación. Es clara, relevante y útil para técnicos y extensionistas.",b3201c56-8d1d-4207-8058-01724152d3bf
+19,¿Qué variedades presentan mejor adaptación a suelos ácidos?,Genotype,G,"En el contexto proporcionado no se menciona explícitamente la adaptación de las variedades de papa a suelos ácidos. Sin embargo, se puede inferir información relevante sobre la adaptación general de las variedades a diferentes condiciones agroecológicas, que puede ayudar en la selección según el tipo de suelo:
+
+- **INIA 316 (Roja Ayacuchana):** Adaptada a la sierra del Perú entre 2100 y 3800 msnm, con buena respuesta a fertilización y tolerancia a verdeo, pero no se especifica su comportamiento en suelos ácidos.
+
+- **INIA 315 (Anteñita):** Adaptada a la sierra entre 2200 y 3800 msnm, con resistencia a rancha y tolerancia a roña, requiere poco abonamiento nitrogenado y responde bien a fertilización orgánica. No se menciona específicamente su adaptación a suelos ácidos.
+
+- **INIA 314 (Tocasina):** Adaptada a la sierra entre 2000 y 3900 msnm, con buena respuesta a fertilización y preferencia por suelos bien drenados y fértiles, pero no se indica su tolerancia a suelos ácidos.
+
+- **INIA 313 (Wankita):** No se especifica adaptación a suelos ácidos ni características relacionadas con el tipo de suelo.
+
+**Conclusión:**  
+El documento no proporciona información directa sobre la adaptación de estas variedades a suelos ácidos. Para determinar qué variedades son más adecuadas para suelos ácidos, se recomienda consultar estudios específicos o realizar pruebas de campo en esas condiciones.",3,4,5,3,3,"La respuesta reconoce correctamente la falta de información específica sobre adaptación a suelos ácidos y describe las características de varias variedades, pero no responde de manera directa a la pregunta original. Es clara y técnicamente correcta, pero la utilidad es limitada porque no ofrece una recomendación concreta ni alternativas prácticas.",3153b105-2972-43b3-ac64-fe04d0973b16
+20,¿Cómo afecta el tamaño de semilla según variedad?,Genotype,G,"En el contexto proporcionado no se incluye información específica sobre cómo afecta el tamaño de semilla según variedad en el cultivo de papa. El documento se enfoca principalmente en la evaluación de características morfológicas y pigmentación para distinguir variedades de papa, como la CIP-KALLPA YAWRI frente a Serranita y Yungay, pero no aborda el impacto del tamaño de semilla en el manejo o desarrollo del cultivo.
+
+Por lo tanto, no es posible responder con base en el contexto dado. Si requiere información sobre el efecto del tamaño de semilla en papa, sería necesario consultar fuentes adicionales especializadas en manejo agronómico de papa.",2,4,5,2,2,"La respuesta reconoce correctamente la falta de información específica en el contexto, pero no responde a la pregunta original sobre el efecto del tamaño de semilla según variedad. Es clara y precisa en su limitación, pero poco útil y relevante para el manejo del cultivo de papa.",ca3fe4a0-1ba3-4e60-9627-4ff263139cd3
+21,¿Cómo afecta la altitud al desarrollo fenológico del cultivo?,Environment,E,"En el contexto proporcionado sobre el cultivo de papa, no se menciona información específica acerca de cómo la altitud afecta el desarrollo fenológico del cultivo. 
+
+El texto se enfoca principalmente en aspectos relacionados con el impacto del cambio climático (temperatura y precipitación) en la aptitud climática y rendimiento de la papa en diferentes regiones y altitudes, pero no detalla el efecto directo de la altitud sobre el desarrollo fenológico.
+
+Por lo tanto, no es posible responder con precisión a la pregunta sobre el efecto de la altitud en el desarrollo fenológico del cultivo de papa basándonos únicamente en el contexto disponible.",2,3,4,2,2,"La respuesta reconoce la falta de información específica en el contexto, pero no aporta conocimientos generales sobre el efecto de la altitud en el desarrollo fenológico de la papa, lo cual sería esperable en una respuesta técnica. Es clara, pero poco útil y relevante para la pregunta planteada.",2d37d885-85d4-427a-83b2-1ec6b89c195d
+22,¿Qué efecto tiene la radiación UV elevada en zonas altoandinas?,Environment,E,"Según el contexto proporcionado sobre el cultivo de papa y la incidencia de patógenos, el efecto de la radiación UV elevada en zonas altoandinas es el siguiente:
+
+- La radiación solar, incluyendo la radiación UV, afecta la viabilidad de los esporangios de Phytophthora infestans, patógeno causante de la tizón tardío en papa.
+- Bajo condiciones de días soleados (mayor radiación acumulada), la dosis efectiva (ED) para la infección de esporangios unidos al esporangióforo es menor (20.3 MJ/m²), y se reduce hasta tres veces si la radiación es directa.
+- Los esporangios libres presentan una ED aún menor (6.14 MJ/m²), lo que indica que la radiación solar directa reduce significativamente la viabilidad de estos esporangios.
+- En zonas altoandinas, donde la radiación UV es elevada, la exposición solar puede disminuir la supervivencia y viabilidad de los esporangios de patógenos en el aire y suelo, reduciendo potencialmente la infección pre-emergente en brotes de papa.
+- Sin embargo, a pesar de esta reducción, se encontró un alto potencial de infección (41.9%) en brotes pre-emergentes, lo que indica que la radiación UV no elimina completamente el riesgo de infección, debido a la alta concentración y deposición de esporangios en el ambiente.
+
+En resumen, la radiación UV elevada en zonas altoandinas contribuye a reducir la viabilidad de esporangios de patógenos en el cultivo de papa, pero no elimina completamente el riesgo de infección, por lo que se deben mantener medidas de manejo integradas para el control de enfermedades.",4,4,4,4,4,"La respuesta es relevante y técnicamente correcta al explicar el efecto de la radiación UV sobre la viabilidad de esporangios de patógenos en papa, especialmente Phytophthora infestans. Es clara y útil para un técnico, aunque se centra principalmente en el tizón tardío y no aborda otros posibles efectos fisiológicos de la radiación UV sobre la planta de papa. Las recomendaciones son prácticas, pero podrían ampliarse para ser más integrales.",0beb486e-b47e-4104-93e7-4214ccdb3d98;961b3e4c-b3be-41f7-b91b-21cc4db84a5f
+23,¿Cómo influyen suelos volcánicos en la nutrición del cultivo?,Environment,E,"En el contexto proporcionado no se menciona información específica sobre la influencia de los suelos volcánicos en la nutrición del cultivo de papa. Por lo tanto, no es posible brindar una respuesta técnica basada en los documentos disponibles.
+
+Si requieres información sobre manejo de suelos o nutrición de la papa en general, puedo ayudarte con base en otros datos o documentos que tengas.",2,2,4,1,2,"La respuesta no aborda la pregunta sobre la influencia de suelos volcánicos en la nutrición del cultivo de papa, limitándose a señalar la falta de información contextual. No aporta datos técnicos ni recomendaciones prácticas, aunque es clara en su comunicación.",57cb101c-df10-40a5-b6b9-90dd34829392;96ec0f02-6981-429a-a531-031cdfac0268
+24,¿Qué impacto tiene la precipitación irregular en el rendimiento?,Environment,E,"En el contexto proporcionado no se menciona explícitamente el impacto de la precipitación irregular en el rendimiento del cultivo de papa. Sin embargo, se hace referencia a factores relacionados con el clima y el agua que pueden afectar la producción, tales como:
+
+- Calidad del agua de riego: Se indica que aguas provenientes de manantiales pueden contaminarse en temporada lluviosa, y que aguas de lagunas o ríos pueden contener patógenos que afectan la planta, lo que sugiere que la variabilidad climática y la precipitación pueden influir en la calidad del agua disponible para riego.
+
+- Clima inadecuado: En el análisis de riesgos, el clima inadecuado tiene un valor de impacto y probabilidad que varía según la región, lo que indica que las condiciones climáticas, posiblemente incluyendo la precipitación irregular, pueden afectar el rendimiento.
+
+- Invernadero y control ambiental: Se menciona la importancia de un invernadero adecuado para controlar las condiciones ambientales, lo que puede mitigar efectos negativos del clima variable.
+
+En resumen, aunque el documento no detalla específicamente el impacto de la precipitación irregular, se puede inferir que:
+
+- La precipitación irregular puede afectar la calidad y disponibilidad del agua para riego, aumentando el riesgo de contaminación y enfermedades.
+
+- Puede influir en las condiciones climáticas que afectan el desarrollo de la planta, requiriendo un manejo adecuado del ambiente (por ejemplo, uso de invernaderos).
+
+- La variabilidad climática es un factor de riesgo moderado a alto que puede reducir el rendimiento si no se maneja adecuadamente.
+
+Para un análisis más detallado sobre el impacto directo de la precipitación irregular en el rendimiento de papa, sería necesario consultar fuentes adicionales específicas sobre manejo climático del cultivo.",3,3,4,3,3,"La respuesta reconoce la falta de información explícita sobre el impacto de la precipitación irregular y hace inferencias razonables sobre su posible efecto en el rendimiento, pero no aborda de manera directa ni específica el impacto agronómico de la precipitación irregular en el cultivo de papa. La explicación es clara, pero la utilidad y relevancia se ven limitadas por la falta de recomendaciones prácticas y detalles técnicos concretos.",fc1818cd-a7ed-4744-85c2-67a976c90398
+25,¿Cómo afecta la temperatura mínima al crecimiento vegetativo?,Environment,E,"La temperatura mínima afecta el crecimiento vegetativo de la planta de papa de la siguiente manera, según el contexto proporcionado:
+
+- La papa se adapta a climas tropicales fríos, con temperaturas mínimas nocturnas ideales entre 8 y 15°C.
+- Temperaturas internas menores a 4°C pueden causar daños en las plantas, afectando negativamente su desarrollo.
+- La tasa de asimilación neta de carbono (crecimiento y aumento de peso de la planta) es mayor entre 18 y 23°C; por debajo de este rango, el crecimiento vegetativo puede ser más lento.
+- Temperaturas bajas dentro de los módulos de aeroponía inducen la tuberización, lo que puede disminuir el crecimiento vegetativo si la planta cambia antes a la fase de tuberización.
+- En resumen, temperaturas mínimas demasiado bajas (<4°C) dañan la planta, mientras que temperaturas nocturnas moderadas (8-15°C) favorecen un buen crecimiento vegetativo y desarrollo saludable.",5,5,5,5,5,"La respuesta aborda directamente cómo la temperatura mínima afecta el crecimiento vegetativo de la papa, proporciona rangos de temperatura relevantes, explica los efectos fisiológicos y menciona implicancias prácticas como la inducción de tuberización. Es clara, precisa y útil para la toma de decisiones en el manejo del cultivo.",fc1818cd-a7ed-4744-85c2-67a976c90398
+26,¿Qué papel juega la textura del suelo en la formación de tubérculos?,Environment,E,"El contexto proporcionado no contiene información específica sobre el papel que juega la textura del suelo en la formación de tubérculos de papa. Se mencionan factores ambientales como temperatura, fotoperiodo, humedad del suelo y manejo del agua, pero no se aborda directamente la influencia de la textura del suelo en la tuberización.
+
+Por lo tanto, no es posible responder con precisión a la pregunta basándose únicamente en el contexto disponible. Si requiere información sobre este aspecto, sería necesario consultar fuentes adicionales especializadas en fisiología y manejo del cultivo de papa.",2,3,4,1,2,"La respuesta no aborda directamente la pregunta sobre el papel de la textura del suelo en la formación de tubérculos, limitándose a señalar la falta de información en el contexto. Aunque es clara en su explicación, no aporta información útil ni relevante para el manejo del cultivo de papa.",b3201c56-8d1d-4207-8058-01724152d3bf
+27,¿Cómo influye el pH ácido en la disponibilidad de fósforo?,Environment,E,"El pH ácido influye en la disponibilidad de fósforo en el cultivo de papa de la siguiente manera:
+
+- En condiciones de pH bajo (ácido), la disponibilidad de fósforo disminuye, lo que puede provocar deficiencias de este nutriente en la planta.
+- El fósforo es un macronutriente esencial para la síntesis, transporte y almacenamiento de almidones, y para asegurar un buen número de tubérculos al inicio de la tuberización.
+- Un pH ácido puede limitar la absorción de fósforo, afectando negativamente el vigor inicial de la planta, retrasando la madurez y reduciendo el rendimiento en número y tamaño de tubérculos.
+- Por lo tanto, es importante mantener un pH ligeramente ácido, idealmente entre 6,5 y 6,8 en sistemas aeropónicos, para optimizar la disponibilidad de fósforo y otros nutrientes.
+
+En resumen, un pH demasiado ácido reduce la disponibilidad de fósforo, afectando el desarrollo y rendimiento del cultivo de papa.",5,4,5,4,4,"La respuesta explica correctamente que el pH ácido reduce la disponibilidad de fósforo y describe sus efectos en el cultivo de papa. Sin embargo, menciona un rango de pH ideal específico para sistemas aeropónicos (6,5-6,8), que no es necesariamente aplicable a todos los sistemas de cultivo de papa, lo que afecta ligeramente la exactitud y utilidad. El resto de la información es clara, relevante y técnicamente adecuada.",fc1818cd-a7ed-4744-85c2-67a976c90398
+28,¿Qué efectos tiene el cambio climático en sistemas andinos?,Environment,E,"Los efectos del cambio climático en los sistemas de producción de papa en la región andina, según el contexto proporcionado, son los siguientes:
+
+- **Aumento de temperatura**:  
+  - Se proyectan incrementos significativos en la temperatura media anual (por ejemplo, 2.5 °C para 2030 y hasta 2.9 °C para 2050 en zonas como Cundinamarca y Boyacá).  
+  - Este aumento puede afectar diversos procesos fisiológicos del cultivo, provocando disminuciones en el rendimiento que pueden variar entre 5 % y 35 % dependiendo de la zona y el periodo analizado.
+
+- **Cambios en precipitación**:  
+  - Se espera un incremento en la precipitación media (por ejemplo, un aumento de 100 mm para 2050 en algunas regiones).  
+  - Estos cambios pueden modificar la disponibilidad hídrica, un factor clave para el cultivo de papa.
+
+- **Variación en la aptitud climática para el cultivo**:  
+  - Modelos como ECOCROP indican que la aptitud climática promedio para el cultivo en zonas andinas podría disminuir ligeramente (de 84 % a 81 % entre el presente y 2050).  
+  - Algunas zonas podrían perder aptitud climática, mientras que otras, especialmente en altitudes mayores, podrían volverse más aptas para la producción.
+
+- **Incremento de plagas y enfermedades**:  
+  - El aumento de temperatura puede favorecer la proliferación de plagas y enfermedades, afectando la productividad y aumentando el uso de productos químicos.
+
+- **Impacto socioambiental**:  
+  - La presión para expandir áreas agrícolas hacia zonas de protección y pastizales ricos en carbono puede generar un círculo vicioso de degradación ambiental.  
+  - Se requiere promover tecnologías y prácticas que aumenten la productividad sin expandir la frontera agrícola ni incrementar el uso de agroquímicos tóxicos.
+
+En resumen, el cambio climático en los sistemas andinos de producción de papa implica desafíos en términos de rendimiento, manejo de plagas, adaptación a nuevas condiciones climáticas y sostenibilidad ambiental.",5,5,5,5,5,"La respuesta aborda de manera precisa y detallada los principales efectos del cambio climático en los sistemas andinos de producción de papa, incluyendo aspectos fisiológicos, climáticos, fitosanitarios y socioambientales. Utiliza datos concretos y modelos reconocidos, y presenta la información de forma clara y útil para la toma de decisiones técnicas.",2d37d885-85d4-427a-83b2-1ec6b89c195d;87caa09e-7bcd-42e4-a04a-07b7c0709b7f
+29,¿Cómo afecta la pendiente del terreno al manejo hídrico?,Environment,E,"El contexto proporcionado no contiene información específica sobre cómo la pendiente del terreno afecta el manejo hídrico en el cultivo de papa. Por lo tanto, no puedo ofrecer una respuesta basada en los documentos disponibles. Si tienes otra consulta relacionada con las prácticas bajas en carbono o manejo integrado en el cultivo de papa, estaré encantado de ayudarte.",2,3,4,1,2,"La respuesta no aborda la pregunta sobre el efecto de la pendiente en el manejo hídrico, limitándose a señalar la falta de información contextual. Aunque es clara en su limitación, no aporta información útil ni relevante para el manejo del cultivo de papa.",96ec0f02-6981-429a-a531-031cdfac0268
+30,¿Qué riesgos climáticos predominan en papa andina?,Environment,E,"Los riesgos climáticos predominantes en el cultivo de papa andina, según el contexto proporcionado, son los siguientes:
+
+- **Aumento de temperatura**:  
+  - Se proyectan incrementos de temperatura media anual de aproximadamente 2,5 °C para 2030 y hasta 2,9 °C para 2050 en regiones como Cundinamarca y Boyacá.  
+  - Estos aumentos afectan procesos fisiológicos del cultivo, lo que puede reducir los rendimientos entre un 5 % y un 35 % en algunas zonas.  
+
+- **Variación en la precipitación**:  
+  - Se espera un incremento en la precipitación media anual, por ejemplo, un aumento de 100 mm para 2050 en ciertas zonas andinas.  
+  - Cambios en patrones de lluvia pueden afectar la disponibilidad hídrica y la respuesta fisiológica de la planta.  
+
+- **Cambios en la aptitud climática para el cultivo**:  
+  - Modelos ecológicos indican una leve disminución en la aptitud climática para la papa en zonas tradicionales, aunque no se prevén limitaciones climáticas severas para la producción en el futuro cercano.  
+  - Se observan pérdidas fuertes de aptitud en algunos municipios específicos (Putumayo, Cundinamarca, Santander).  
+
+- **Incremento de plagas y enfermedades**:  
+  - El aumento de temperatura puede favorecer la proliferación de plagas y enfermedades, lo que impacta negativamente la productividad y puede aumentar el uso de productos químicos tóxicos.  
+
+- **Expansión y cambio en zonas aptas para el cultivo**:  
+  - Se proyecta un aumento de nuevas zonas aptas para la papa en altitudes más altas, mientras que algunas zonas tradicionales podrían perder aptitud.  
+
+Estos riesgos climáticos requieren la adopción de tecnologías, prácticas de manejo y políticas que permitan mantener o aumentar la productividad de manera sostenible, minimizando impactos ambientales y sociales.",5,5,5,4,5,"La respuesta identifica y explica de manera precisa los principales riesgos climáticos para la papa andina, incluyendo temperatura, precipitación, aptitud climática, plagas y cambios en zonas aptas. Es clara y técnicamente correcta, aunque las recomendaciones prácticas podrían ser más específicas.",2d37d885-85d4-427a-83b2-1ec6b89c195d;87caa09e-7bcd-42e4-a04a-07b7c0709b7f
+31,¿Cuál es la densidad de siembra recomendada en zonas altoandinas?,Management,M,"La densidad de siembra recomendada para el cultivo de papa, incluyendo en zonas altoandinas, es la siguiente:
+
+- **Número de plantas por hectárea:** 37,037 plantas/ha.
+- **Distancia entre plantas:** 0.30 metros.
+- **Distancia entre surcos:** 0.90 metros.
+
+Esta densidad favorece la aireación y el desarrollo adecuado de los tubérculos. En zonas altoandinas, donde la mecanización puede ser limitada, se recomienda además la siembra con labranza mínima o chaquitaclla, que interviene el suelo solo lo necesario y puede complementarse con acolchado para conservar humedad y reducir malezas.",5,5,5,5,5,"La respuesta proporciona datos específicos y correctos sobre la densidad de siembra y distancias recomendadas, además de contextualizar prácticas apropiadas para zonas altoandinas. Es clara, precisa y útil para técnicos o extensionistas.",90bd815c-5ef0-4421-9c97-b27ec5523ec6
+32,¿Cómo debe ajustarse la fertilización nitrogenada en suelos andinos?,Management,M,"En el contexto del cultivo de papa en suelos andinos, el ajuste de la fertilización nitrogenada debe considerar aspectos relacionados con la forma de cultivo (por ejemplo, aeroponía) y las características del suelo y agua. Según el contexto proporcionado, se pueden destacar las siguientes recomendaciones para ajustar la fertilización nitrogenada:
+
+- **Uso de soluciones nutritivas específicas:**  
+  En sistemas hidropónicos o aeropónicos, como los usados para producción de semilla de papa, se emplean soluciones nutritivas con concentraciones definidas de nitrógeno en forma de nitratos (N-NO3^-). Por ejemplo, las soluciones nutritivas iniciales contienen alrededor de 150 a 250 mg/L de nitrógeno total, ajustado según la etapa del cultivo.
+
+- **Considerar la fuente y calidad del agua:**  
+  El nitrógeno en forma de nitratos en el agua debe evaluarse, ya que niveles elevados (>30 mg/L) pueden representar un grado severo de restricción para su uso, afectando la estabilidad de la solución nutritiva y la disponibilidad del nitrógeno para la planta.
+
+- **Ajuste según etapa del cultivo:**  
+  Se utilizan dos soluciones nutritivas diferenciadas:  
+  - Inicial (desde trasplante hasta aporque, primeros 35-40 días) con mayor concentración de nitrógeno para favorecer el desarrollo vegetativo.  
+  - Final (desde aporque hasta cosecha) con ajustes en nitrógeno para evitar excesos que puedan afectar la calidad tuberaria.
+
+- **Monitoreo y análisis foliar:**  
+  Es recomendable realizar análisis periódicos de concentración de nitrógeno en hojas y otras partes de la planta para ajustar la fertilización de manera precisa, evitando deficiencias o excesos.
+
+- **Uso de fertilizantes adecuados:**  
+  En aeroponía se deben usar fertilizantes altamente solubles y con bajo contenido de impurezas o contaminantes que puedan afectar la absorción del nitrógeno.
+
+En resumen, la fertilización nitrogenada en suelos andinos para cultivo de papa debe ajustarse mediante el uso de soluciones nutritivas balanceadas, considerando la calidad del agua, la etapa del cultivo y el monitoreo nutricional, especialmente en sistemas hidropónicos o aeropónicos.",3,3,4,3,3,"La respuesta se enfoca principalmente en sistemas hidropónicos o aeropónicos, que no son la práctica predominante en suelos andinos para papa, donde el manejo suele ser en suelo convencional. Aunque menciona aspectos técnicos válidos para sistemas sin suelo, no aborda de manera suficiente el ajuste de fertilización nitrogenada en suelos andinos tradicionales, limitando su relevancia y utilidad práctica para la mayoría de productores.",fc1818cd-a7ed-4744-85c2-67a976c90398
+33,¿Qué estrategias de manejo existen para controlar rancha (tizón tardío)?,Management,M,"Las estrategias de manejo para controlar el Tizón Tardío de la papa (rancha) en Ecuador, según el estudio realizado por el CIP y el INIAP, son las siguientes:
+
+- **Uso de fungicidas con base en un Sistema de Apoyo a la Decisión (SAD):**  
+  - Inicio de aspersiones al 80% de la emergencia del cultivo.  
+  - Alternancia de ingredientes activos según su modo de acción para evitar resistencia.  
+  - Uso limitado de azoxistrobina (solo una vez y solo si hay presencia de oidio y/o roya).  
+  - Aplicación de fungicidas de contacto y sistémicos combinados.
+
+- **Rotaciones de fungicidas evaluadas:**  
+  - **Rotación 1:** Incluye fungicidas de contacto (propineb y mandipropamida) y sistémicos (dimetomorf, fosfito de potasio, propamocarb, azoxistrobina, metalaxil y cimoxanil).  
+  - **Rotación 2:** Similar a la 1 pero sin metalaxil.  
+  - **Rotación 3:** Sin metalaxil ni cimoxanil, con mayor reducción del impacto ambiental.
+
+- **Comparación con estrategias tradicionales:**  
+  - Estrategia del agricultor (control químico intensivo sin SAD).  
+  - Control positivo (aplicación semanal de mancozeb).  
+  - Control negativo (sin control).
+
+- **Resultados relevantes:**  
+  - Las rotaciones con SAD lograron reducir la severidad del Tizón Tardío y mantener o mejorar el rendimiento en comparación con el control positivo y la estrategia del agricultor.  
+  - Se logró una reducción significativa en el número de aplicaciones de fungicidas (50-70% menos en variedades susceptibles).  
+  - La rotación 3 mostró la mayor reducción del impacto ambiental (entre 60 y 90% menor que el control positivo).
+
+En resumen, la mejor estrategia recomendada es la aplicación de fungicidas bajo un Sistema de Apoyo a la Decisión que considere la susceptibilidad de la variedad, el ambiente y la rotación de ingredientes activos, priorizando la rotación 3 para minimizar el impacto ambiental y optimizar el control del Tizón Tardío.",5,5,5,5,5,"La respuesta aborda de manera detallada y técnica las estrategias de manejo para controlar la rancha, incluyendo el uso de fungicidas, rotaciones, sistemas de apoyo a la decisión y consideraciones ambientales. Es precisa, clara y ofrece recomendaciones prácticas y accionables para el manejo del cultivo de papa.",d4f9252d-bd09-425f-b85c-e1c8507154a7
+34,¿Cómo debe programarse el riego en papa en altura?,Management,M,"Para programar el riego en el cultivo aeropónico de papa en altura, se deben considerar las siguientes indicaciones basadas en el manejo post-trasplante:
+
+- El sistema de riego debe funcionar aproximadamente 15 segundos cada 15 minutos, durante las 24 horas del día.
+- Esta programación puede ajustarse según los requerimientos específicos del cultivo.
+- En noches frías y cuando las plántulas son pequeñas, el requerimiento de riego es menor, por lo que se debe reducir la frecuencia o duración del riego en comparación con días más cálidos.
+- Mantener una humedad relativa alta (entre 80 y 90%) es importante para evitar el estrés hídrico, especialmente justo después del trasplante.
+
+En resumen, se recomienda un riego frecuente y breve, con ajustes según temperatura y tamaño de las plántulas para optimizar el desarrollo del cultivo en altura.",2,2,3,2,2,"La respuesta se enfoca en el cultivo aeropónico de papa, mientras que la pregunta es general sobre el riego en papa en altura, lo que suele referirse a condiciones de campo. Las recomendaciones técnicas (tiempos y frecuencias) son específicas para sistemas aeropónicos y no aplican a la mayoría de los cultivos de papa en altura. La explicación es clara, pero la utilidad y relevancia son bajas para el contexto general de la pregunta.",fc1818cd-a7ed-4744-85c2-67a976c90398
+35,¿Qué prácticas reducen el riesgo de heladas?,Management,M,"Para reducir el riesgo de heladas en el cultivo de papa, según el contexto del manejo agrícola bajo en carbono, se recomiendan las siguientes prácticas:
+
+- **Uso de variedades adaptadas a las condiciones locales**:  
+  - Seleccionar variedades nativas o mejoradas que tengan cierto grado de tolerancia al estrés abiótico, incluyendo heladas.  
+  - Esta práctica se aplica en la planificación del cultivo, al momento de elegir la variedad a sembrar.  
+  - Ventajas: reduce la mano de obra para manejar las amenazas climáticas como las heladas.
+
+- **Manejo integrado de plagas y enfermedades (MIP)**:  
+  - Aunque está más enfocado en el control de plagas, el MIP contribuye a mantener cultivos más sanos y resistentes a condiciones adversas, lo que puede ayudar indirectamente a mitigar daños por heladas.
+
+- **Incorporación de árboles y arbustos en el sistema de producción**:  
+  - Uso de cortinas rompevientos, cercas vivas o árboles dispersos que pueden proteger el cultivo de las bajas temperaturas y reducir el impacto de las heladas.  
+  - Esta práctica también contribuye a conservar la agrobiodiversidad y mejorar la calidad del suelo.
+
+Estas prácticas, además de ayudar a reducir el riesgo de heladas, contribuyen a la mitigación del cambio climático y a la resiliencia climática de la pequeña agricultura.",4,4,5,4,4,"La respuesta menciona prácticas relevantes como el uso de variedades tolerantes y barreras vivas, que son apropiadas para reducir el riesgo de heladas. Sin embargo, incluye el manejo integrado de plagas y enfermedades, que no está directamente relacionado con la reducción de heladas, lo que afecta la relevancia y exactitud. La explicación es clara y las recomendaciones son prácticas, aunque faltan otras prácticas clave como el riego por aspersión o el manejo de fechas de siembra.",96ec0f02-6981-429a-a531-031cdfac0268
+36,¿Cuál es el manejo integrado para polilla de la papa?,Management,M,"El manejo integrado de la polilla de la papa, según el contexto proporcionado, incluye las siguientes estrategias:
+
+**Control cultural:**
+- Usar semilla de buena calidad y libre de polilla de la papa.
+- Realizar aporque alto para proteger los tubérculos.
+- Cosechar al terminar el periodo vegetativo, evitando dejar los tubérculos en el suelo por mucho tiempo.
+- No dejar los tubérculos expuestos en el campo por mucho tiempo, especialmente durante la noche.
+- Cosechar y almacenar inmediatamente los tubérculos para reducir la infestación.
+
+**Control natural:**
+- Aprovechar los controladores biológicos naturales que incluyen avispitas parasitas, predadores como cuyecitos (carábidos), mariquitas, chinches y arañas, que ayudan a controlar la población de polilla.
+
+**Monitoreo con feromonas sexuales:**
+- Utilizar difusores impregnados con feromonas sexuales para monitorear las poblaciones de polilla en campo y almacén.
+- Emplear trampas caseras simples con feromonas para el seguimiento de la plaga.
+
+**Control químico y otros métodos:**
+- El contexto no proporciona detalles específicos sobre el control químico para la polilla de la papa, pero se sugiere que el manejo integrado prioriza métodos biológicos y culturales, minimizando el uso de plaguicidas.
+
+Estas prácticas integradas permiten un control efectivo y sostenible de la polilla de la papa, reduciendo daños y pérdidas en el cultivo.",5,5,5,5,5,"La respuesta cubre de manera completa y precisa las principales estrategias del manejo integrado de la polilla de la papa, incluyendo control cultural, biológico, monitoreo y una mención adecuada sobre el uso limitado de químicos. Es clara, práctica y directamente aplicable en campo.",56fd944f-162a-4949-8ac8-c01bdd80a388;cb46c86b-1409-44ba-a522-6e4c6ba3a011
+37,¿Cómo influye la rotación de cultivos en la sanidad del suelo?,Management,M,"La rotación de cultivos influye positivamente en la sanidad del suelo en el cultivo de papa de la siguiente manera:
+
+- **Reducción de plagas y enfermedades:** Al alternar cultivos diferentes, se interrumpe el ciclo de vida de plagas y enfermedades específicas de la papa, disminuyendo su presencia y daño en el suelo y en las plantas.
+
+- **Mejora de la fertilidad del suelo:** La rotación con cultivos que fijan nitrógeno, como leguminosas, aporta nutrientes esenciales, especialmente nitrógeno, mejorando la calidad del suelo para el cultivo siguiente.
+
+- **Conservación de la biodiversidad del suelo:** Al diversificar los cultivos, se promueve una mayor diversidad biológica en el suelo, lo que favorece procesos biológicos beneficiosos para la salud del suelo.
+
+- **Prevención de la degradación del suelo:** La rotación evita el agotamiento de nutrientes específicos y reduce la necesidad de insumos externos, contribuyendo a mantener la fertilidad física y química del suelo.
+
+- **Complemento a la labranza de conservación:** La rotación de cultivos es una práctica incluida en la labranza de conservación, que ayuda a detener o revertir los efectos nocivos del exceso de laboreo sobre el suelo.
+
+En resumen, la rotación de cultivos es una práctica agrícola baja en carbono que mejora la sanidad del suelo, incrementa el rendimiento del cultivo de papa y contribuye a la sostenibilidad ambiental.",5,5,5,5,5,"La respuesta aborda de manera completa y precisa cómo la rotación de cultivos beneficia la sanidad del suelo en papa, cubriendo aspectos clave como reducción de plagas, mejora de fertilidad, biodiversidad y sostenibilidad. Es clara, técnica y ofrece recomendaciones prácticas y accionables.",96ec0f02-6981-429a-a531-031cdfac0268
+38,¿Qué prácticas reducen el estrés hídrico?,Management,M,"Para reducir el estrés hídrico en el cultivo de papa, según el contexto proporcionado, se pueden implementar las siguientes prácticas bajas en carbono:
+
+- **Cosecha de agua de lluvia**  
+  - Técnicas para captar y almacenar agua de lluvia en el suelo o en estructuras como reservorios.  
+  - Permite disponer de agua en condiciones de déficit hídrico, especialmente útil para productores con limitado o nulo acceso a riego.  
+  - Se puede aplicar antes del inicio de la época lluviosa.
+
+- **Tecnificación del riego**  
+  - Instalación de sistemas de riego eficientes, como riego por aspersión o por goteo.  
+  - Evita la pérdida de suelo y el gasto innecesario de agua, aplicando la cantidad adecuada en el momento oportuno.  
+  - Mejora la eficiencia en el uso del recurso hídrico.
+
+- **Uso de variedades adaptadas a las condiciones locales**  
+  - Selección de variedades de papa con tolerancia al estrés abiótico, incluyendo la escasez de agua.  
+  - Reduce la mano de obra y manejo asociado a las amenazas climáticas como el estrés hídrico.
+
+- **Abonos orgánicos y biofermentos**  
+  - Aplicación de abonos sólidos y líquidos que mejoran la fertilidad y estructura del suelo, aumentando su capacidad de retención de agua.  
+  - Contribuyen a mejorar la resistencia del cultivo frente a condiciones de sequía.
+
+- **Abonos verdes**  
+  - Siembra de cultivos transitorios (leguminosas o cereales) que se incorporan al suelo para aumentar materia orgánica y mejorar la retención de agua.  
+  - Mejora la filtración y aireación del suelo, favoreciendo la disponibilidad de agua para la planta.
+
+Estas prácticas contribuyen a mejorar la disponibilidad y uso eficiente del agua en el cultivo de papa, ayudando a mitigar el estrés hídrico.",5,5,5,5,5,"La respuesta aborda de manera precisa y completa varias prácticas agronómicas relevantes y técnicamente correctas para reducir el estrés hídrico en papa. Explica cada práctica con claridad y proporciona recomendaciones prácticas y accionables, adecuadas para técnicos y extensionistas.",96ec0f02-6981-429a-a531-031cdfac0268
+39,¿Cómo manejar la fertilización fosfatada en suelos volcánicos?,Management,M,"En el contexto proporcionado sobre el cultivo de papa y la preparación de soluciones nutritivas, no se ofrece información específica ni directa sobre el manejo de la fertilización fosfatada en suelos volcánicos. 
+
+El documento se enfoca principalmente en la formulación y preparación de soluciones nutritivas para sistemas aeropónicos, incluyendo fuentes de fósforo como el superfosfato triple de calcio, pero no aborda recomendaciones particulares para suelos volcánicos.
+
+Por lo tanto, no es posible proporcionar una respuesta técnica y fundamentada sobre el manejo de la fertilización fosfatada en suelos volcánicos basándose únicamente en el contexto disponible. 
+
+Si requiere información específica sobre ese tema, sería necesario consultar fuentes especializadas en fertilización en suelos volcánicos o estudios agronómicos relacionados.",2,3,5,1,2,"La respuesta reconoce la falta de información específica en el contexto, pero no intenta responder la pregunta ni ofrece recomendaciones generales sobre fertilización fosfatada en suelos volcánicos. Es clara, pero poco relevante y útil para el manejo del cultivo de papa.",a1922187-1296-4026-809d-f8f491ed6adf
+40,¿Qué prácticas favorecen mayor acumulación de materia seca?,Management,M,"Según el contexto proporcionado sobre el cultivo de papa a pequeña escala y las prácticas agrícolas bajas en carbono, las prácticas que favorecen una mayor acumulación de materia seca en el cultivo de papa son aquellas que mejoran la fertilidad del suelo, la retención de agua y la salud general del cultivo. En particular, se destacan:
+
+- **Uso de abonos orgánicos y biofermentos**:  
+  - Aplicación de abonos sólidos y líquidos de origen animal o vegetal (estiércol, compost, humus de lombriz, biol, bocashi, etc.) que aportan nutrientes esenciales para el desarrollo del cultivo.  
+  - Mejora la fertilidad del suelo y promueve un crecimiento más vigoroso de la planta, lo que contribuye a una mayor acumulación de materia seca.
+
+- **Abonos verdes**:  
+  - Siembra de cultivos transitorios (leguminosas o cereales como avena, vicia, arveja, chocho) que se incorporan al suelo para aumentar la materia orgánica y nutrientes, especialmente nitrógeno.  
+  - Mejoran la estructura del suelo, la retención de agua y la disponibilidad de nutrientes, favoreciendo el desarrollo radicular y la acumulación de materia seca.
+
+- **Manejo integrado de plagas (MIP)**:  
+  - Mantener el nivel de daño por plagas y enfermedades por debajo del límite económico aceptable, combinando control mecánico, cultural, biológico y químico eficiente.  
+  - Esto asegura plantas sanas y vigorosas, lo que contribuye a una mayor producción de materia seca.
+
+- **Uso de variedades adaptadas a las condiciones locales**:  
+  - Selección de variedades nativas o mejoradas con tolerancia a estrés abiótico (altas temperaturas, heladas, escasez de agua), lo que reduce el estrés en la planta y favorece un mejor desarrollo y acumulación de materia seca.
+
+- **Manejo del agua mediante tecnificación del riego y cosecha de agua de lluvia**:  
+  - Sistemas de riego eficientes (aspersión, goteo) y técnicas para almacenar agua de lluvia aseguran un suministro adecuado de agua, evitando estrés hídrico que limita la acumulación de materia seca.
+
+En resumen, las prácticas que mejoran la nutrición, salud y condiciones hídricas del cultivo, así como la selección de variedades adaptadas, son las que favorecen una mayor acumulación de materia seca en el cultivo de papa.",5,5,5,5,5,"La respuesta identifica correctamente prácticas clave que favorecen la acumulación de materia seca en papa, como el uso de abonos orgánicos, abonos verdes, manejo integrado de plagas, selección de variedades adaptadas y manejo eficiente del agua. La explicación es clara, técnica y práctica, adecuada para técnicos o extensionistas, y las recomendaciones son directamente accionables en campo.",96ec0f02-6981-429a-a531-031cdfac0268
+41,¿Cómo ajustar el manejo ante pronósticos de helada?,Management,M,"Para ajustar el manejo del cultivo de papa ante pronósticos de helada, se deben considerar prácticas que reduzcan el impacto del estrés abiótico y protejan el cultivo. Según el contexto proporcionado, se recomienda:
+
+- **Uso de variedades adaptadas:**  
+  - Seleccionar y sembrar variedades de papa que tengan tolerancia o resistencia al estrés por bajas temperaturas, incluyendo heladas. Esto debe hacerse en la planificación del cultivo para anticipar condiciones climáticas adversas.
+
+- **Manejo integrado de plagas (MIP):**  
+  - Mantener el cultivo en óptimas condiciones de salud para que sea más resistente a daños por heladas, mediante el control adecuado de plagas y enfermedades.
+
+- **Cosecha de agua de lluvia y manejo hídrico:**  
+  - Asegurar un buen suministro de agua antes de la época de heladas para mantener la planta hidratada, ya que el estrés hídrico puede aumentar la vulnerabilidad a las heladas.
+
+- **Implementación de sistemas de alerta temprana:**  
+  - Utilizar tecnologías o sistemas de monitoreo climático para anticipar eventos de helada y tomar medidas oportunas.
+
+- **Prácticas culturales y protección física:**  
+  - Aunque no se detalla en el contexto, es recomendable proteger físicamente el cultivo (por ejemplo, cubiertas o cortinas rompevientos) para reducir el daño por heladas, aprovechando la experiencia en manejo integrado y agroforestería mencionada.
+
+Estas acciones contribuyen a la resiliencia climática del cultivo de papa, minimizando pérdidas y manteniendo la productividad ante eventos de helada.",5,5,5,5,5,"La respuesta aborda de manera integral y técnica las estrategias para ajustar el manejo ante heladas, incluyendo prácticas preventivas, culturales y de monitoreo. Es clara, relevante y ofrece recomendaciones prácticas y accionables para técnicos y extensionistas.",2d37d885-85d4-427a-83b2-1ec6b89c195d;96ec0f02-6981-429a-a531-031cdfac0268
+42,¿Qué técnicas mejoran la calidad para mercado fresco?,Management,M,"Para mejorar la calidad de la papa destinada al mercado fresco, según el contexto proporcionado, se deben considerar las siguientes técnicas y aspectos clave:
+
+1. Selección y clasificación adecuada:
+   - Realizar la selección y clasificación de las papas lo más cerca posible del productor o en la zona de producción.
+   - Esto permite mejorar la negociación del precio y formas de pago, y reduce costos por rechazos de calidad.
+   - Garantizar coherencia entre las prácticas de cosecha y poscosecha.
+
+2. Manejo postcosecha:
+   - Implementar una transformación primaria desdoblada en dos fases:
+     - Primera fase: lavado, selección y clasificación en planta ubicada en zona de producción.
+     - Segunda fase: almacenamiento y envasado en planta cercana a puntos de venta.
+   - Esto ayuda a mantener la calidad y frescura del producto.
+
+3. Control de la vida útil en anaquel:
+   - Conocer y manejar la vida útil de cada variedad para evitar faltantes o exceso de producto en anaquel.
+   - Reducir la mezcla de variedades a aquellas que respondan mejor al almacenamiento.
+
+4. Promoción y educación al consumidor:
+   - Informar sobre las formas adecuadas de consumo para cada variedad, evitando preparaciones inadecuadas que puedan desalentar el consumo.
+
+5. Integración del pequeño productor:
+   - Incorporar a los pequeños productores en la cadena de calidad mediante sus organizaciones o gobiernos locales para mejorar la calidad desde la producción y reducir costos de transacción.
+
+6. Institucionalización de categorías y origen:
+   - Establecer categorías claras de papas nativas y un sello de origen para garantizar la calidad y autenticidad en el mercado.
+
+Estas técnicas e innovaciones institucionales contribuyen a garantizar la calidad del alimento fresco, satisfacer las exigencias del mercado y posicionar mejor la papa nativa en el mercado fresco.",5,5,5,5,5,"La respuesta aborda de manera integral técnicas relevantes y correctas para mejorar la calidad de la papa para mercado fresco, incluyendo manejo postcosecha, clasificación, vida útil, integración de productores y aspectos institucionales. Es clara, práctica y útil para técnicos y extensionistas.",1e346a2a-d388-464f-b731-6b57efafbf6e;b3201c56-8d1d-4207-8058-01724152d3bf
+43,¿Cómo reducir incidencia de sarna común?,Management,M,"Para reducir la incidencia de sarna común en el cultivo de papa, se recomienda aplicar las siguientes prácticas basadas en el manejo integrado y buenas prácticas agronómicas:
+
+- **Elección de terreno adecuado:** Seleccionar terrenos donde no se hayan reportado problemas previos de sarna común para evitar la presencia del patógeno en el suelo.
+
+- **Uso de semilla sana:** Utilizar semilla certificada y libre de sarna común para evitar la introducción del patógeno en el campo.
+
+- **Eliminación de rastrojos y malezas:** Retirar restos del cultivo anterior y malezas que puedan albergar el patógeno, reduciendo así la fuente de inoculo.
+
+- **Preparación adecuada del terreno:** Realizar araduras profundas para enterrar restos infectados y mejorar las condiciones del suelo.
+
+- **Rotación de cultivos:** Alternar la papa con cultivos no hospedantes para disminuir la población del patógeno en el suelo.
+
+- **Uso de variedades resistentes:** Informarse y seleccionar variedades de papa que presenten resistencia genética a la sarna común.
+
+- **Manejo de materia orgánica:** Incorporar materia orgánica que favorezca la actividad de microorganismos benéficos que pueden ayudar a controlar patógenos.
+
+- **Cosecha oportuna y manejo postcosecha:** Evitar daños en los tubérculos que faciliten la entrada del patógeno y manejar adecuadamente el almacenamiento para prevenir el desarrollo de la enfermedad.
+
+Estas medidas contribuyen a un manejo integrado que reduce la incidencia y severidad de la sarna común en papa.",5,5,5,5,5,"La respuesta aborda de manera integral y precisa las principales estrategias para reducir la incidencia de sarna común en papa, siguiendo buenas prácticas agronómicas. Es clara, detallada y ofrece recomendaciones prácticas y accionables para el manejo del cultivo.",57b62b95-4739-426f-842a-0416b4f6b9db;c4bce58f-2f78-4852-b359-469b52803a8a
+44,¿Qué manejo reduce azúcares reductores antes de cosecha?,Management,M,"En el contexto proporcionado sobre el cultivo de papa, no se menciona explícitamente un manejo específico para reducir los azúcares reductores antes de la cosecha. El material se enfoca principalmente en prácticas agrícolas bajas en carbono, manejo de fertilizantes, riego, manejo integrado de plagas, uso de semilla sana, labranza de conservación, abonos verdes, entre otros aspectos relacionados con la productividad, mitigación del cambio climático y conservación del suelo.
+
+Por lo tanto, no hay información suficiente en el contexto para responder directamente a qué manejo reduce los azúcares reductores antes de la cosecha en papa.
+
+Si requiere información específica sobre ese tema, sería necesario consultar fuentes especializadas en fisiología y manejo poscosecha de papa.",2,3,4,2,2,"La respuesta no aborda directamente la pregunta sobre el manejo para reducir azúcares reductores antes de la cosecha, limitándose a señalar la ausencia de información en el contexto y sugiriendo consultar otras fuentes. Aunque es clara y técnicamente correcta en su limitación, no aporta recomendaciones prácticas ni información relevante para el manejo solicitado.",96ec0f02-6981-429a-a531-031cdfac0268
+45,¿Cómo manejar el cultivo bajo agricultura familiar?,Management,M,"Para manejar el cultivo de papa bajo agricultura familiar, es recomendable aplicar prácticas agrícolas bajas en carbono que contribuyan a la productividad, adaptación al cambio climático, mitigación y conservación de la biodiversidad. A continuación, se describen las principales recomendaciones basadas en el contexto proporcionado:
+
+1. **Preparación y manejo del suelo:**
+   - Utilizar **abonos verdes** (leguminosas o cereales de rápido crecimiento) para incorporar nutrientes y materia orgánica al suelo, mejorando su estructura y fertilidad.
+   - Implementar **labranza de conservación**, que incluye no quemar residuos, incorporarlos al suelo, y realizar labranza mínima o cero para conservar la humedad y mejorar la fertilidad física y química.
+   - Realizar análisis de suelo para aplicar fertilizantes de forma eficiente, con dosis, tipo y momento adecuados (fertilización inteligente).
+
+2. **Manejo del agua:**
+   - Instalar sistemas de riego tecnificado (aspersión o goteo) para optimizar el uso del agua, evitar pérdidas de suelo y asegurar un riego eficiente durante todo el ciclo del cultivo.
+
+3. **Manejo del tubérculo-semilla:**
+   - Seleccionar tubérculos-semilla sanos mediante aislamiento del lote, protección con plaguicidas y labores culturales, y erradicación de plantas o tubérculos atípicos para reducir plagas y enfermedades.
+
+4. **Manejo integrado de plagas (MIP):**
+   - Combinar control mecánico, cultural, biológico y químico (en dosis adecuadas) para mantener las plagas y enfermedades por debajo del límite económico aceptable.
+   - Realizar monitoreo constante para diagnóstico temprano y optimizar el uso de enemigos naturales.
+
+5. **Diversificación y rotación:**
+   - Practicar la rotación de cultivos y el uso de cultivos intercalados que fijen nitrógeno (leguminosas) para mejorar la salud del suelo y reducir la incidencia de plagas.
+
+6. **Organización y registro:**
+   - Llevar un sistema de registro del proceso productivo para medir la huella de carbono, lo que puede ayudar a mejorar la productividad y acceder a mercados más competitivos.
+
+7. **Capacitación y trabajo comunitario:**
+   - Capacitarse en las prácticas mencionadas y, cuando sea posible, implementar acciones en asociación con otros productores para compartir recursos y conocimientos.
+
+Estas prácticas permiten mejorar la calidad y rendimiento del cultivo de papa, reducir la huella de carbono y contribuir a la resiliencia climática de la agricultura familiar.",5,5,5,5,5,"La respuesta aborda de manera integral el manejo del cultivo de papa en el contexto de la agricultura familiar, cubriendo aspectos técnicos clave como manejo del suelo, agua, semilla, plagas, rotación, organización y capacitación. Las recomendaciones son precisas, prácticas y alineadas con buenas prácticas agronómicas, presentadas de forma clara y estructurada, facilitando su aplicación por técnicos o extensionistas.",96ec0f02-6981-429a-a531-031cdfac0268
+46,¿Qué prácticas aumentan la sostenibilidad en la región andina?,Management,M,"Las prácticas que aumentan la sostenibilidad en el cultivo de papa en la región andina, según el contexto proporcionado, incluyen:
+
+- **Uso de variedades nativas de papa:** La producción basada en variedades nativas contribuye a la diversificación productiva y puede mejorar la disponibilidad de alimentos nutritivos adaptados a las condiciones locales.
+
+- **Innovaciones tecnológicas en producción de semillas:** Mejorar la calidad y disponibilidad de semillas mediante técnicas adecuadas favorece la productividad y la estabilidad del sistema productivo.
+
+- **Diversificación productiva:** Integrar otros cultivos y alimentos de origen animal (como cuyes y huevos) dentro de los sistemas productivos locales contribuye a una dieta más nutritiva y a la generación de ingresos para pequeños productores.
+
+- **Educación nutricional:** Promover el conocimiento y aprovechamiento adecuado de los alimentos producidos mejora las prácticas de alimentación, la calidad de la dieta y la salud de las familias rurales.
+
+- **Articulación agricultura-nutrición:** Implementar modelos de intervención que integren la producción agrícola con la nutrición, generando sinergias para mejorar la seguridad alimentaria y nutricional.
+
+- **Biofortificación:** Incorporar cultivos biofortificados, como papas con mayor contenido de micronutrientes, para aumentar el consumo de nutrientes clave y reducir deficiencias nutricionales.
+
+- **Enfoque integral de seguridad alimentaria:** Considerar las dimensiones de disponibilidad, acceso, uso, estabilidad y la incidencia en políticas públicas locales para fortalecer la sostenibilidad del sistema agroalimentario.
+
+Estas prácticas, combinadas, contribuyen a mejorar la sostenibilidad de los sistemas productivos basados en la papa en la zona andina, impactando positivamente en la nutrición, generación de ingresos y calidad de vida de las poblaciones rurales.",5,5,5,4,5,"La respuesta aborda de manera integral prácticas relevantes y técnicamente correctas para aumentar la sostenibilidad en la región andina, incluyendo aspectos agronómicos, nutricionales y de diversificación. Es clara y comprensible, aunque algunas recomendaciones (como educación nutricional) son menos directamente accionables para el manejo agronómico, pero siguen siendo útiles en el contexto de sostenibilidad.",2b6737e3-7541-4fae-bee8-fa661c4c080a
+47,¿Cómo influye el aporque en el rendimiento?,Management,M,"El contexto proporcionado no contiene información específica sobre el efecto del aporque en el rendimiento del cultivo de papa. Por lo tanto, no es posible responder con base en los documentos disponibles. 
+
+Si requiere información técnica sobre el aporque y su influencia en el rendimiento, le recomiendo consultar fuentes especializadas en manejo agronómico de la papa o estudios técnicos específicos sobre esta práctica.",2,3,4,1,2,"La respuesta no aborda directamente la pregunta sobre la influencia del aporque en el rendimiento, limitándose a señalar la falta de información en el contexto. Aunque es clara y evita dar información incorrecta, no aporta datos útiles ni recomendaciones prácticas para el manejo del cultivo de papa.",3c187cde-6adf-4d15-b77e-22f44abc1b96
+48,¿Cuál es el momento óptimo de cosecha?,Management,M,"El momento óptimo de cosecha de la papa se determina en función del tipo de campaña de cultivo y la madurez del tubérculo. Según el contexto proporcionado, se proponen tres fechas de cosecha principales:
+
+- **Cosecha temprana:** entre 80 y 90 días después de la siembra (DDS).
+- **Cosecha intermedia:** entre 100 y 120 DDS.
+- **Cosecha tardía:** entre 120 y 140 DDS.
+
+**Consideraciones para determinar el momento óptimo:**
+
+- La primera cosecha y las siguientes deben ajustarse a la duración de la campaña de cultivo local, ya que en campañas cortas solo se permiten cosechas tempranas e intermedias.
+- Se recomienda detener el riego dos semanas antes del corte del follaje para facilitar la cosecha.
+- El follaje debe cortarse (manual o químicamente) para facilitar la separación de tubérculos.
+- La cosecha debe realizarse entre 10 y 15 días después del corte del follaje.
+- La madurez del llenado de tubérculos se evalúa analizando el peso y rendimiento de tubérculos comerciales en las diferentes fechas de cosecha:
+  - Clones sin diferencias significativas entre fechas se consideran de madurez temprana.
+  - Clones con mejor rendimiento en la segunda fecha se consideran de madurez intermedia.
+  - Clones con mejor rendimiento en la tercera fecha se consideran de madurez tardía.
+
+**En resumen:**
+
+El momento óptimo de cosecha depende del tipo de campaña y del comportamiento del cultivo, pero generalmente se encuentra entre los 80 y 140 días después de la siembra, ajustando la fecha según la madurez del tubérculo y las condiciones locales. Es fundamental realizar el corte del follaje y esperar el tiempo recomendado antes de cosechar para obtener un mejor rendimiento y calidad.",5,5,5,5,5,"La respuesta aborda de manera completa el momento óptimo de cosecha de la papa, considerando tanto los días después de la siembra como la madurez del tubérculo y las prácticas recomendadas (corte de follaje, suspensión de riego). Es técnicamente precisa, clara y útil para la toma de decisiones en campo.",4c4b352f-5217-40f3-9aa4-4a744edad7aa;b3201c56-8d1d-4207-8058-01724152d3bf
+49,¿Cómo manejar el almacenamiento en zonas frías?,Management,M,"Para manejar el almacenamiento de papa en zonas frías, es importante considerar el tipo de papa (consumo o semilla) y las condiciones específicas del almacén. A continuación, se detallan recomendaciones basadas en el contexto proporcionado:
+
+**Almacenamiento para papa de consumo:**
+- El ambiente debe ser oscuro, frío, ventilado y aireado.
+- En campo, se puede almacenar en cuartos oscuros, ensacados o amontonados en rumas sobre el suelo.
+- En zonas alejadas, es común hacer rumas enterrando la papa y cubriéndola con bastante paja, aprovechando el frío natural para conservarla por varios meses.
+- Importante: la papa almacenada en estas condiciones no debe usarse para semilla.
+
+**Almacenamiento para papa-semilla:**
+- El almacén debe ser aireado, frío y con bastante luz indirecta o difusa.
+- Se utilizan tarimas o plataformas de dos o tres niveles hechas con base de carrizo o malla de alambre.
+- En cada tarima se colocan de dos a tres capas de tubérculos-semilla, para asegurar espacio, luz y ventilación.
+- La luz induce que la papa se verdee, lo que la hace menos apetecible para insectos y favorece brotes cortos y fuertes.
+- Se puede adaptar cualquier lugar en el campo para construir estos almacenes, incluso el altillo de una casa.
+
+**Protección en el almacén:**
+- Tradicionalmente se usan hojas y ramas de plantas aromáticas como muña, eucalipto, molle y tara para repeler insectos, especialmente la polilla de la papa.
+- Estas hojas se colocan debajo y encima de la papa y se esparcen por todo el almacén.
+- En algunos lugares se usan insecticidas para tratar la semilla antes y durante el almacenamiento; se debe tener mucho cuidado en su manipulación, usando guantes y ropa protectora, y almacenándolos fuera del alcance de niños.
+
+Estas prácticas ayudan a conservar la calidad de la papa en zonas frías, aprovechando las condiciones ambientales y protegiendo los tubérculos de plagas y daños.",5,5,5,5,5,"La respuesta aborda de manera específica y diferenciada el manejo del almacenamiento de papa para consumo y semilla en zonas frías, considerando prácticas tradicionales y técnicas, así como medidas de protección contra plagas. Es clara, técnicamente correcta y ofrece recomendaciones prácticas y accionables.",6854847d-fe9d-4ee5-bf48-af54ef9d1811;acba38b9-8b86-44a9-bf86-88218238c721;fc1818cd-a7ed-4744-85c2-67a976c90398
+50,¿Qué estrategias de manejo minimizan pérdidas postcosecha?,Management,M,"Las estrategias de manejo que minimizan pérdidas postcosecha en el cultivo de papa, según el contexto proporcionado, incluyen:
+
+- **Manejo del tubérculo-semilla**:  
+  - Comienza en el campo antes de la cosecha y continúa hasta la siembra.  
+  - Basado en tres principios de sanidad:  
+    1. **Aislamiento**: Establecer el lote de semilla alejado de campos comerciales para evitar plagas y enfermedades.  
+    2. **Protección**: Uso combinado de plaguicidas y labores culturales para proteger el cultivo.  
+    3. **Erradicación**: Eliminación de tubérculos y plantas atípicos.  
+  - Ventajas: Permite contar con semilla sana, reduce riesgos de plagas y enfermedades, mejora rendimientos y calidad.  
+  - Requiere capacitación, mano de obra específica y adaptaciones en bodegas e infraestructura para almacenamiento.
+
+- **Tecnificación del riego**:  
+  - Instalación de sistemas de riego (aspersión, goteo) para evitar pérdida de suelo y gasto innecesario de agua.  
+  - Uso de la cantidad óptima de agua según características del suelo y cultivo.  
+  - Contribuye a mantener la calidad del cultivo y evitar daños por estrés hídrico que pueden afectar la postcosecha.
+
+- **Uso eficiente de fertilizantes**:  
+  - Aplicación oportuna y localizada basada en análisis de suelo para evitar deficiencias que puedan afectar la calidad del tubérculo.  
+  - Mejora la salud y vigor de la planta, lo que repercute en la calidad postcosecha.
+
+- **Labranza de conservación**:  
+  - Conserva la fertilidad y estructura del suelo, mejorando la calidad del cultivo y su resistencia a daños.
+
+- **Manejo integrado de plagas (MIP)**:  
+  - Mantiene el daño de plagas y enfermedades bajo el límite económico aceptable, lo que reduce pérdidas y deterioro del tubérculo.  
+  - Incluye control mecánico, cultural, biológico y químico eficiente.
+
+- **Abonos orgánicos y biofermentos**:  
+  - Mejoran la fertilidad del suelo y la salud del cultivo, contribuyendo a tubérculos de mejor calidad y mayor resistencia a daños.
+
+- **Uso de variedades adaptadas a condiciones locales**:  
+  - Variedades con tolerancia a estrés abiótico que pueden mantener mejor la calidad y reducir pérdidas postcosecha.
+
+En resumen, la combinación de un manejo adecuado del tubérculo-semilla, riego tecnificado, fertilización eficiente, control integrado de plagas, conservación del suelo y uso de variedades adaptadas contribuye a minimizar las pérdidas postcosecha en el cultivo de papa. Además, es importante contar con infraestructura adecuada para el almacenamiento y manejo posterior a la cosecha.",4,4,5,4,4,"La respuesta cubre varias estrategias relevantes para minimizar pérdidas postcosecha, aunque mezcla prácticas de manejo pre-cosecha y de campo que, si bien influyen en la calidad postcosecha, no abordan directamente prácticas específicas de manejo postcosecha como curado, almacenamiento, ventilación y control de temperatura/humedad. Es técnicamente correcta y clara, pero podría ser más precisa y útil si se enfocara más en las prácticas postcosecha directas.",96ec0f02-6981-429a-a531-031cdfac0268

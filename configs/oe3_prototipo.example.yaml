@@ -1,0 +1,28 @@
+# OE3: Prototipo del asistente (hereda arquitectura OE2)
+project:
+  root: "."
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  vectorstore_dir: "data/vectorstore"
+  outputs_dir: "outputs/oe3"
+
+oe1:
+  collection_name: "papa_cgspace_corpus"
+
+embed:
+  embedding_model: "text-embedding-3-small"
+
+retriever:
+  top_k: 5
+  max_context_tokens: 3500
+
+llm:
+  model: "gpt-4.1-mini"
+  temperature: 0.2
+  max_tokens: 1024
+
+oe3:
+  log_queries: true
+  log_dir: "outputs/oe3/logs"

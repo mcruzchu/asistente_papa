@@ -1,0 +1,29 @@
+# OE4: Evaluación del prototipo (hereda arquitectura OE2)
+project:
+  root: "."
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  vectorstore_dir: "data/vectorstore"
+  outputs_dir: "outputs/oe4"
+
+oe1:
+  collection_name: "papa_cgspace_corpus"
+
+embed:
+  embedding_model: "text-embedding-3-small"
+
+retriever:
+  top_k: 5
+  max_context_tokens: 3500
+
+llm:
+  model: "gpt-4.1-mini"
+  temperature: 0.2
+  max_tokens: 1024
+
+oe4:
+  queries_file: "configs/eval_queries_50.yaml"
+  judge_model: "gpt-4.1"
+  output_csv: "outputs/oe4/eval_resultados_juez.csv"

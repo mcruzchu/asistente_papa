@@ -1,0 +1,207 @@
+# Consultas para evaluación OE4 - 50 preguntas por estrato (P, G, E, M)
+# ESTRATO P: Performance (10), G: Genotype (10), E: Environment (10), M: Management (20)
+queries:
+  # ESTRATO P — Performance (10)
+  - question_id: 1
+    question: "¿Qué factores influyen en la variabilidad del rendimiento de papa en zonas altoandinas?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 2
+    question: "¿Cómo afecta la altitud al contenido de materia seca del tubérculo?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 3
+    question: "¿Qué variables determinan la concentración de azúcares reductores?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 4
+    question: "¿Cómo se clasifica el calibre de papa para mercado fresco en la región andina?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 5
+    question: "¿Qué indicadores permiten evaluar calidad comercial del tubérculo?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 6
+    question: "¿Cómo influye el estrés hídrico en la formación de tubérculos?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 7
+    question: "¿Qué defectos fisiológicos son más comunes en papa cultivada a más de 3000 msnm?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 8
+    question: "¿Cómo afecta el frío nocturno al rendimiento final?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 9
+    question: "¿Qué relación existe entre área foliar y rendimiento en papa andina?"
+    estrato: "P"
+    categoria: "Performance"
+  - question_id: 10
+    question: "¿Cómo impacta la helada en la productividad del cultivo?"
+    estrato: "P"
+    categoria: "Performance"
+  # ESTRATO G — Genotype (10)
+  - question_id: 11
+    question: "¿Qué variedades de papa son más resistentes a heladas en la región andina?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 12
+    question: "¿Qué diferencias agronómicas existen entre papa nativa y papa mejorada?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 13
+    question: "¿Qué variedades presentan mayor tolerancia a Phytophthora infestans?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 14
+    question: "¿Cómo influye la precocidad varietal en sistemas de altura?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 15
+    question: "¿Qué características genéticas determinan el color del tubérculo?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 16
+    question: "¿Qué variedades son más aptas para procesamiento en zonas andinas?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 17
+    question: "¿Cómo varía la duración del ciclo según la variedad?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 18
+    question: "¿Qué resistencia genética existe frente a virus PVY?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 19
+    question: "¿Qué variedades presentan mejor adaptación a suelos ácidos?"
+    estrato: "G"
+    categoria: "Genotype"
+  - question_id: 20
+    question: "¿Cómo afecta el tamaño de semilla según variedad?"
+    estrato: "G"
+    categoria: "Genotype"
+  # ESTRATO E — Environment (10)
+  - question_id: 21
+    question: "¿Cómo afecta la altitud al desarrollo fenológico del cultivo?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 22
+    question: "¿Qué efecto tiene la radiación UV elevada en zonas altoandinas?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 23
+    question: "¿Cómo influyen suelos volcánicos en la nutrición del cultivo?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 24
+    question: "¿Qué impacto tiene la precipitación irregular en el rendimiento?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 25
+    question: "¿Cómo afecta la temperatura mínima al crecimiento vegetativo?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 26
+    question: "¿Qué papel juega la textura del suelo en la formación de tubérculos?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 27
+    question: "¿Cómo influye el pH ácido en la disponibilidad de fósforo?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 28
+    question: "¿Qué efectos tiene el cambio climático en sistemas andinos?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 29
+    question: "¿Cómo afecta la pendiente del terreno al manejo hídrico?"
+    estrato: "E"
+    categoria: "Environment"
+  - question_id: 30
+    question: "¿Qué riesgos climáticos predominan en papa andina?"
+    estrato: "E"
+    categoria: "Environment"
+  # ESTRATO M — Management (20)
+  - question_id: 31
+    question: "¿Cuál es la densidad de siembra recomendada en zonas altoandinas?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 32
+    question: "¿Cómo debe ajustarse la fertilización nitrogenada en suelos andinos?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 33
+    question: "¿Qué estrategias de manejo existen para controlar rancha (tizón tardío)?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 34
+    question: "¿Cómo debe programarse el riego en papa en altura?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 35
+    question: "¿Qué prácticas reducen el riesgo de heladas?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 36
+    question: "¿Cuál es el manejo integrado para polilla de la papa?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 37
+    question: "¿Cómo influye la rotación de cultivos en la sanidad del suelo?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 38
+    question: "¿Qué prácticas reducen el estrés hídrico?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 39
+    question: "¿Cómo manejar la fertilización fosfatada en suelos volcánicos?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 40
+    question: "¿Qué prácticas favorecen mayor acumulación de materia seca?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 41
+    question: "¿Cómo ajustar el manejo ante pronósticos de helada?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 42
+    question: "¿Qué técnicas mejoran la calidad para mercado fresco?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 43
+    question: "¿Cómo reducir incidencia de sarna común?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 44
+    question: "¿Qué manejo reduce azúcares reductores antes de cosecha?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 45
+    question: "¿Cómo manejar el cultivo bajo agricultura familiar?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 46
+    question: "¿Qué prácticas aumentan la sostenibilidad en la región andina?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 47
+    question: "¿Cómo influye el aporque en el rendimiento?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 48
+    question: "¿Cuál es el momento óptimo de cosecha?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 49
+    question: "¿Cómo manejar el almacenamiento en zonas frías?"
+    estrato: "M"
+    categoria: "Management"
+  - question_id: 50
+    question: "¿Qué estrategias de manejo minimizan pérdidas postcosecha?"
+    estrato: "M"
+    categoria: "Management"

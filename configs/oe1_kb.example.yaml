@@ -1,0 +1,39 @@
+project:
+  root: "."
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  vectorstore_dir: "data/vectorstore"
+  outputs_dir: "outputs/oe1"
+
+oe1:
+  metadata_csv: "outputs/oe1/metadata.csv"
+  corpus_index_csv: "outputs/oe1/corpus_index.csv"
+  processed_index_csv: "outputs/oe1/processed_index.csv"
+  chunks_index_csv: "outputs/oe1/chunks_index.csv"
+
+embed:
+  embedding_model: "text-embedding-3-small"
+  collection_name: "papa_cgspace_corpus"
+  max_tokens_per_chunk: 2000
+  overlap_tokens: 200
+  max_doc_tokens: 250000
+
+preprocess:
+  min_chars_no_ocr: 150
+  tesseract_lang: "spa+eng"
+  ocr_dpi: 200
+  use_ocr: true  # false = solo pdfplumber (más rápido, sin poppler)
+
+# Criterios de inclusión (metadata): Región Andina + Centroamérica, 2000-2026
+metadata:
+  countries: "Peru, Bolivia, Ecuador, Colombia, Panama, Costa Rica, Chile, Venezuela"
+  date_range: "[2000 TO 2026]"
+  access: "Open Access"
+  subject: "potatoes"
+  fetch_doi: false  # true = consulta DOI por ítem (más lento)
+
+download:
+  user_agent: "asistente_papa/0.1"
+  timeout_sec: 60

@@ -1,0 +1,48 @@
+# Entorno / OS
+.DS_Store
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos temporales / no evidencias
+.matplotlib/
+.vscode/
+*.egg-info/
+*.md
+
+# Datos y resultados (no versionar)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/vectorstore/*
+!data/vectorstore/.gitkeep
+outputs/*
+!outputs/oe1/
+outputs/oe1/*
+!outputs/oe1/.gitkeep
+# Evidencias OE1 (para tesis - archivos que sí se suben al repositorio)
+!outputs/oe1/metadata.csv
+!outputs/oe1/corpus_index.csv
+!outputs/oe1/processed_index.csv
+!outputs/oe1/chunks_index.csv
+!outputs/oe1/bibliometria/
+!outputs/oe1/bibliometria/*
+outputs/oe1/bibliometria/.DS_Store
+!outputs/oe3/
+outputs/oe3/*
+!outputs/oe3/.gitkeep
+!outputs/oe3/verificacion_requisitos.txt
+!outputs/oe4/
+outputs/oe4/*
+!outputs/oe4/.gitkeep
+!outputs/oe4/eval_resultados_juez.csv
+
+# Logs y debug
+*.log
+debug_output.ndjson
+
+# Jupyter (por si aparece)
+.ipynb_checkpoints/

@@ -1,0 +1,26 @@
+# OE2: Arquitectura RAG (alineada con OE1)
+# Usa ChromaDB + OpenAI embeddings de OE1
+project:
+  root: "."
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  vectorstore_dir: "data/vectorstore"
+  outputs_dir: "outputs/oe2"
+
+# Referencia a OE1: misma colección y modelo de embeddings
+oe1:
+  collection_name: "papa_cgspace_corpus"
+
+embed:
+  embedding_model: "text-embedding-3-small"
+
+retriever:
+  top_k: 5
+  max_context_tokens: 3500
+
+llm:
+  model: "gpt-4.1-mini"
+  temperature: 0.2
+  max_tokens: 1024

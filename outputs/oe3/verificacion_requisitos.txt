@@ -1,0 +1,89 @@
+======================================================================
+REPORTE DE VERIFICACIÓN DE REQUISITOS - OE3 Prototipo
+======================================================================
+
+1. TESTS AUTOMATIZADOS (pytest)
+--------------------------------------------------
+============================= test session starts ==============================
+platform darwin -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0 -- /Volumes/T9/Work/Programming/UNAL_TrabajoFinal/asistente_papa/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Volumes/T9/Work/Programming/UNAL_TrabajoFinal/asistente_papa
+configfile: pyproject.toml
+plugins: anyio-4.12.1
+collecting ... collected 7 items
+
+tests/test_oe3_assistant.py::test_trace_sources_extracts_doc_id_and_chunk_index PASSED [ 14%]
+tests/test_oe3_assistant.py::test_trace_sources_handles_empty_result PASSED [ 28%]
+tests/test_oe3_assistant.py::test_trace_sources_handles_missing_meta_fields PASSED [ 42%]
+tests/test_oe3_assistant.py::test_run_assistant_single_query_calls_build_retriever_and_answer_query PASSED [ 57%]
+tests/test_oe3_assistant.py::test_run_assistant_single_query_handles_no_context PASSED [ 71%]
+tests/test_oe3_assistant.py::test_run_assistant_without_query_enters_interactive_mode PASSED [ 85%]
+tests/test_oe3_assistant.py::test_run_assistant_with_log_queries_passes_callback PASSED [100%]
+
+============================== 7 passed in 0.49s ===============================
+
+Resultado: PASSED (7 tests)
+
+2. RNF3 - Falla sin vector store (integración OE1)
+--------------------------------------------------
+OK: Falla correctamente sin vectorstore.
+   Mensaje: No existe el vector store: /Volumes/T9/Work/Programming/UNAL_TrabajoFinal/asiste...
+
+3. RT1-RT3 - Restricciones técnicas
+--------------------------------------------------
+RT1 (ChromaDB en retriever): OK
+RT2 (embedding text-embedding-3-small): OK
+RT3 (colección papa_cgspace_corpus): OK
+
+4. RNF1 - Configuración por YAML
+--------------------------------------------------
+  top_k: OK
+  max_context_tokens: OK
+  model: OK
+  temperature: OK
+
+5. RD1-RD3 - Requisitos de dominio (prompt)
+--------------------------------------------------
+RD1 (público técnicos/profesionales agrícolas): OK
+RD2 (respuestas en español): OK
+RD3 (tono técnico y claro): OK
+
+6. RF1-RF4, RD1-RD3 - Consultas reales por dominio ontológico (2 por dominio)
+--------------------------------------------------
+Consultas ejecutadas: 12 (2 por dominio)
+
+  Cadena de valor y uso:
+  [OK] ¿Qué alternativas de procesamiento existen para la papa en la región a...
+  [OK] ¿Cómo reducir las pérdidas de papa en poscosecha?
+
+  Plagas y enfermedades:
+  [OK] ¿Cómo controlar el tizón tardío (Phytophthora infestans) en papa?
+  [OK] ¿Cuáles son las principales plagas que afectan el cultivo de papa en l...
+
+  Contexto socioeconómico:
+  [OK] ¿Qué prácticas favorecen la seguridad alimentaria en sistemas de peque...
+  [OK] ¿Cómo puede el cultivo de papa contribuir a los medios de vida en zona...
+
+  Germoplasma y material genético:
+  [OK] ¿Qué variedades de papa son recomendadas para zonas con alta incidenci...
+  [OK] ¿Cómo funciona el sistema de semillas de papa en la región andina?
+
+  Manejo del cultivo:
+  [OK] ¿Qué recomendaciones de fertilización existen para el cultivo de papa?
+  [OK] ¿Cómo manejar el riego en papa en condiciones de secano?
+
+  Estrés abiótico:
+  [OK] ¿Qué prácticas ayudan a reducir el impacto de la sequía en el cultivo ...
+  [OK] ¿Cómo minimizar el daño por heladas en la papa?
+
+Resultado: 12 OK, 0 fallos
+
+RF1 (respuesta coherente): OK
+RF2 (basada en corpus): OK (chunks mostrados)
+RF3 (búsqueda semántica): OK (ChromaDB)
+RF4 (trazabilidad doc_id, chunk_index): OK
+RD1-RD3 (español, técnico): OK
+
+======================================================================
+Fin del reporte
+======================================================================

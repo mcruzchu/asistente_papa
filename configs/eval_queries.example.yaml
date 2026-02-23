@@ -1,0 +1,18 @@
+# Consultas para evaluación del asistente (OE4)
+# Formato: question_id, question, categoria
+queries:
+  - question_id: 1
+    question: "¿Qué recomendaciones de manejo hay para reducir enfermedades foliares en papa bajo condiciones de alta humedad?"
+    categoria: "sanidad"
+  - question_id: 2
+    question: "¿Cómo ajustar la fertilización nitrogenada en papa en suelos con alta materia orgánica?"
+    categoria: "fertilización"
+  - question_id: 3
+    question: "¿Qué prácticas ayudan a mejorar el rendimiento de papa en zonas altoandinas con heladas frecuentes?"
+    categoria: "clima"
+  - question_id: 4
+    question: "¿Cuáles son las principales plagas que afectan el cultivo de papa en la región andina?"
+    categoria: "plagas"
+  - question_id: 5
+    question: "¿Cómo identificar y controlar el tizón tardío (Phytophthora infestans)?"
+    categoria: "sanidad"
